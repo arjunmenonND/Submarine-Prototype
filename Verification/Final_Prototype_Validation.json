@@ -1,0 +1,108 @@
+{
+  "blender_version": "5.1.2",
+  "blend": {
+    "checks": {
+      "blend_exists": true,
+      "required_objects_present": true,
+      "submarine_geometry_preserved": true,
+      "open_action_present": true,
+      "close_action_present": true,
+      "lid_hinge_pivot_correct": true,
+      "hatch_uvs_present": true,
+      "hydraulic_constraints_present": true,
+      "open_animation_angles_correct": true,
+      "hydraulic_connected_and_aligned": true,
+      "handrails_clear_lid_sweep": true,
+      "ladder_and_shaft_stationary": true,
+      "close_animation_angles_correct": true,
+      "genuine_hull_opening": true
+    },
+    "open_states": {
+      "1": {
+        "lid_angle_degrees": 0.0,
+        "expected_angle_degrees": 0.0,
+        "hydraulic_anchor_distance": 0.50279,
+        "piston_start_error": 0.0,
+        "piston_end_error": 0.0,
+        "housing_alignment_dot": 1.0,
+        "side_rail_clearance": 0.65,
+        "rear_rail_clearance": 0.13
+      },
+      "30": {
+        "lid_angle_degrees": 45.0,
+        "expected_angle_degrees": 45.0,
+        "hydraulic_anchor_distance": 0.45532,
+        "piston_start_error": 0.0,
+        "piston_end_error": 0.0,
+        "housing_alignment_dot": 1.0,
+        "side_rail_clearance": 0.53227,
+        "rear_rail_clearance": 0.13
+      },
+      "60": {
+        "lid_angle_degrees": 100.0,
+        "expected_angle_degrees": 100.0,
+        "hydraulic_anchor_distance": 0.32791,
+        "piston_start_error": 0.0,
+        "piston_end_error": 0.0,
+        "housing_alignment_dot": 1.0,
+        "side_rail_clearance": 0.20322,
+        "rear_rail_clearance": 0.13
+      }
+    },
+    "close_angles": {
+      "1": 100.0,
+      "30": 45.0,
+      "60": 0.0
+    },
+    "opening_center_hit_z": -0.095,
+    "mesh_count": 100,
+    "hatch_polygon_count": 4668
+  },
+  "fbx": {
+    "checks": {
+      "fbx_exists": true,
+      "required_objects_roundtrip": true,
+      "expected_mesh_count": true,
+      "source_backups_not_exported": true,
+      "lid_pivot_roundtrip": true,
+      "animation_data_imported": true
+    },
+    "mesh_count": 63,
+    "action_names": [
+      "SM_EscapeHatch_Lid|SM_EscapeHatch_Lid|EscapeHatch_Close",
+      "SM_EscapeHatch_Lid|SM_EscapeHatch_Lid|EscapeHatch_Open"
+    ],
+    "lid_location": [
+      0.73,
+      -1.65,
+      1.31
+    ],
+    "materials": [
+      "MAT_Final_Hatch_Hardware",
+      "MAT_Final_Hatch_Lid",
+      "MAT_Final_Hatch_Rim",
+      "MAT_Final_Hydraulic_Housing",
+      "MAT_Final_Hydraulic_Piston",
+      "MAT_Final_Ladder_Steel",
+      "MAT_Final_Shaft_Industrial",
+      "MAT_Final_Stainless_Handrail",
+      "MAT_Final_Watertight_Rubber",
+      "MAT_Hatch_Interior_WarmLight",
+      "MAT_Hull_Detail",
+      "MAT_Hull_NavalCharcoal",
+      "MAT_Masts_DarkMetal",
+      "MAT_Panel_Seam",
+      "MAT_Propeller_Bronze",
+      "MAT_Sail_NavalCharcoal"
+    ]
+  },
+  "renders": {
+    "Submarine_ThreeQuarter.png": true,
+    "Hatch_Closed.png": true,
+    "Hatch_Partially_Open.png": true,
+    "Hatch_Fully_Open.png": true,
+    "Hatch_Hydraulic_Closeup.png": true,
+    "Hatch_TopDown_Ladder.png": true
+  },
+  "all_checks_passed": true
+}

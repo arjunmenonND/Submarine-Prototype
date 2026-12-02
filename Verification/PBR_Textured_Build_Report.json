@@ -1,0 +1,123 @@
+{
+  "blender_version": "5.1.2",
+  "source": "C:\\Users\\menon\\Downloads\\Sub\\Final_Prototype\\NoRailing\\Submarine_Final_Prototype_NoRailing.blend",
+  "source_overwritten": false,
+  "output_blend": "C:\\Users\\menon\\Downloads\\Sub\\Final_Prototype\\PBR_Textured\\Submarine_Final_Prototype_PBR.blend",
+  "output_fbx": "C:\\Users\\menon\\Downloads\\Sub\\Final_Prototype\\PBR_Textured\\Submarine_Final_Prototype_PBR.fbx",
+  "texture_directory": "C:\\Users\\menon\\Downloads\\Sub\\Final_Prototype\\PBR_Textured\\Textures",
+  "texture_files": [
+    "C:\\Users\\menon\\Downloads\\Sub\\Final_Prototype\\PBR_Textured\\Textures\\Hull_BaseColor_2K.png",
+    "C:\\Users\\menon\\Downloads\\Sub\\Final_Prototype\\PBR_Textured\\Textures\\Hull_Roughness_2K.png",
+    "C:\\Users\\menon\\Downloads\\Sub\\Final_Prototype\\PBR_Textured\\Textures\\Hull_Metallic_2K.png",
+    "C:\\Users\\menon\\Downloads\\Sub\\Final_Prototype\\PBR_Textured\\Textures\\Hull_Normal_2K.png",
+    "C:\\Users\\menon\\Downloads\\Sub\\Final_Prototype\\PBR_Textured\\Textures\\Hatch_BaseColor_1K.png",
+    "C:\\Users\\menon\\Downloads\\Sub\\Final_Prototype\\PBR_Textured\\Textures\\Hatch_Roughness_1K.png",
+    "C:\\Users\\menon\\Downloads\\Sub\\Final_Prototype\\PBR_Textured\\Textures\\Hatch_Metallic_1K.png",
+    "C:\\Users\\menon\\Downloads\\Sub\\Final_Prototype\\PBR_Textured\\Textures\\Hatch_Normal_1K.png",
+    "C:\\Users\\menon\\Downloads\\Sub\\Final_Prototype\\PBR_Textured\\Textures\\Hardware_BaseColor_1K.png",
+    "C:\\Users\\menon\\Downloads\\Sub\\Final_Prototype\\PBR_Textured\\Textures\\Hardware_Roughness_1K.png",
+    "C:\\Users\\menon\\Downloads\\Sub\\Final_Prototype\\PBR_Textured\\Textures\\Hardware_Metallic_1K.png",
+    "C:\\Users\\menon\\Downloads\\Sub\\Final_Prototype\\PBR_Textured\\Textures\\Hardware_Normal_1K.png",
+    "C:\\Users\\menon\\Downloads\\Sub\\Final_Prototype\\PBR_Textured\\Textures\\Propeller_BaseColor_1K.png",
+    "C:\\Users\\menon\\Downloads\\Sub\\Final_Prototype\\PBR_Textured\\Textures\\Propeller_Roughness_1K.png",
+    "C:\\Users\\menon\\Downloads\\Sub\\Final_Prototype\\PBR_Textured\\Textures\\Propeller_Metallic_1K.png",
+    "C:\\Users\\menon\\Downloads\\Sub\\Final_Prototype\\PBR_Textured\\Textures\\Propeller_Normal_1K.png"
+  ],
+  "texture_count": 16,
+  "materials": [
+    "M_PBR_Hull_2K",
+    "M_PBR_Hatch_1K",
+    "M_PBR_Hardware_1K",
+    "M_PBR_Propeller_1K"
+  ],
+  "object_groups": {
+    "Hull": [
+      "SM_Hull_Main",
+      "SM_Sail_Fairing",
+      "SM_Sail",
+      "SM_SailPlane_Starboard",
+      "SM_SailPlane_Port",
+      "SM_BowPlane_Starboard",
+      "SM_BowPlane_Port",
+      "SM_SternPlane_Starboard",
+      "SM_SternPlane_Port",
+      "SM_Rudder_Upper",
+      "SM_Rudder_Lower",
+      "DTL_Hull_Ring_01",
+      "DTL_Hull_Ring_02",
+      "DTL_Hull_Ring_03",
+      "DTL_Hull_Ring_04",
+      "DTL_Hull_Ring_05",
+      "DTL_Hull_Ring_06",
+      "DTL_Hull_Ring_07",
+      "DTL_Hull_Ring_08",
+      "DTL_Deck_Hatch_01",
+      "DTL_Deck_Hatch_02",
+      "DTL_Deck_Hatch_03",
+      "DTL_Deck_Hatch_04",
+      "DTL_Deck_Hatch_05",
+      "DTL_Side_Recess_Port",
+      "DTL_Vent_Port_01",
+      "DTL_Vent_Port_02",
+      "DTL_Vent_Port_03",
+      "DTL_Side_Recess_Starboard",
+      "DTL_Vent_Starboard_01",
+      "DTL_Vent_Starboard_02",
+      "DTL_Vent_Starboard_03"
+    ],
+    "Hatch": [
+      "SM_EscapeHatch_Rim",
+      "SM_EscapeHatch_Lid",
+      "SM_EscapeHatch_Lid_ReinforcingRing",
+      "SM_EscapeHatch_AccessShaft"
+    ],
+    "Hardware": [
+      "SM_Propeller_Shaft",
+      "SM_Mast_Periscopic",
+      "SM_Mast_Antenna_A",
+      "SM_Mast_Antenna_B",
+      "SM_Mast_Snorkel",
+      "SM_Mast_Periscopic_Head",
+      "SM_EscapeHatch_Hinge",
+      "SM_EscapeHatch_LockingWheel",
+      "SM_EscapeHatch_LockingHandles",
+      "SM_EscapeHatch_LockingClamps",
+      "SM_EscapeHatch_Lid_Bolts",
+      "SM_EscapeHatch_Ladder",
+      "SM_EscapeHatch_HydraulicSupport",
+      "SM_EscapeHatch_HydraulicCylinder",
+      "SM_EscapeHatch_HydraulicRod",
+      "SM_EscapeHatch_HydraulicLidPivot"
+    ],
+    "Propeller": [
+      "SM_Propeller_Hub",
+      "SM_Propeller_Cap",
+      "SM_Propeller_Blade_01",
+      "SM_Propeller_Blade_02",
+      "SM_Propeller_Blade_03",
+      "SM_Propeller_Blade_04",
+      "SM_Propeller_Blade_05",
+      "SM_Propeller_Blade_06"
+    ],
+    "PreservedSpecial": [
+      "SM_EscapeHatch_WatertightSeal",
+      "SM_EscapeHatch_InteriorLights"
+    ]
+  },
+  "geometry_and_transforms_unchanged": true,
+  "missing_uvs": [],
+  "lid_pivot": [
+    0.73,
+    -1.65,
+    1.31
+  ],
+  "open_action_present": true,
+  "close_action_present": true,
+  "renders": {
+    "complete": "C:\\Users\\menon\\Downloads\\Sub\\Final_Prototype\\PBR_Textured\\Submarine_PBR_Complete.png",
+    "hatch_closeup": "C:\\Users\\menon\\Downloads\\Sub\\Final_Prototype\\PBR_Textured\\EscapeHatch_PBR_Closeup.png",
+    "hatch_open": "C:\\Users\\menon\\Downloads\\Sub\\Final_Prototype\\PBR_Textured\\EscapeHatch_PBR_Open.png",
+    "hatch_closed": "C:\\Users\\menon\\Downloads\\Sub\\Final_Prototype\\PBR_Textured\\EscapeHatch_PBR_Closed.png"
+  },
+  "export_mesh_count": 62
+}

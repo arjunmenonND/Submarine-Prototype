@@ -1,0 +1,89 @@
+{
+  "blender_version": "5.1.2",
+  "source": "C:\\Users\\menon\\Downloads\\Sub\\Submarine_Prototype.blend",
+  "source_overwritten": false,
+  "output_blend": "C:\\Users\\menon\\Downloads\\Sub\\Improved\\Submarine_Improved.blend",
+  "output_fbx": "C:\\Users\\menon\\Downloads\\Sub\\Improved\\Submarine_Improved.fbx",
+  "mesh_count": 46,
+  "materials": [
+    "MAT_Hull_NavalCharcoal",
+    "MAT_Sail_NavalCharcoal",
+    "MAT_Masts_DarkMetal",
+    "MAT_Propeller_Bronze",
+    "MAT_Hull_Detail",
+    "MAT_Panel_Seam"
+  ],
+  "bounds": {
+    "min": [
+      -2.11518,
+      -9.25,
+      -1.95
+    ],
+    "max": [
+      2.11518,
+      8.38,
+      3.98
+    ],
+    "dimensions": [
+      4.23037,
+      17.63,
+      5.93
+    ]
+  },
+  "polygon_count": 12850,
+  "renders": {
+    "Front": "C:\\Users\\menon\\Downloads\\Sub\\Improved\\Front_View.png",
+    "Rear": "C:\\Users\\menon\\Downloads\\Sub\\Improved\\Rear_View.png",
+    "Left": "C:\\Users\\menon\\Downloads\\Sub\\Improved\\Left_View.png",
+    "Right": "C:\\Users\\menon\\Downloads\\Sub\\Improved\\Right_View.png",
+    "Perspective": "C:\\Users\\menon\\Downloads\\Sub\\Improved\\Perspective_View.png"
+  },
+  "object_names": [
+    "SM_Hull_Main",
+    "SM_Sail_Fairing",
+    "SM_Sail",
+    "SM_SailPlane_Starboard",
+    "SM_SailPlane_Port",
+    "SM_BowPlane_Starboard",
+    "SM_BowPlane_Port",
+    "SM_SternPlane_Starboard",
+    "SM_SternPlane_Port",
+    "SM_Rudder_Upper",
+    "SM_Rudder_Lower",
+    "SM_Propeller_Shaft",
+    "SM_Propeller_Hub",
+    "SM_Propeller_Cap",
+    "SM_Propeller_Blade_01",
+    "SM_Propeller_Blade_02",
+    "SM_Propeller_Blade_03",
+    "SM_Propeller_Blade_04",
+    "SM_Propeller_Blade_05",
+    "SM_Propeller_Blade_06",
+    "SM_Mast_Periscopic",
+    "SM_Mast_Antenna_A",
+    "SM_Mast_Antenna_B",
+    "SM_Mast_Snorkel",
+    "SM_Mast_Periscopic_Head",
+    "DTL_Hull_Ring_01",
+    "DTL_Hull_Ring_02",
+    "DTL_Hull_Ring_03",
+    "DTL_Hull_Ring_04",
+    "DTL_Hull_Ring_05",
+    "DTL_Hull_Ring_06",
+    "DTL_Hull_Ring_07",
+    "DTL_Hull_Ring_08",
+    "DTL_Deck_Hatch_01",
+    "DTL_Deck_Hatch_02",
+    "DTL_Deck_Hatch_03",
+    "DTL_Deck_Hatch_04",
+    "DTL_Deck_Hatch_05",
+    "DTL_Side_Recess_Port",
+    "DTL_Vent_Port_01",
+    "DTL_Vent_Port_02",
+    "DTL_Vent_Port_03",
+    "DTL_Side_Recess_Starboard",
+    "DTL_Vent_Starboard_01",
+    "DTL_Vent_Starboard_02",
+    "DTL_Vent_Starboard_03"
+  ]
+}

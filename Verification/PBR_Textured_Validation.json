@@ -1,0 +1,480 @@
+{
+  "blender_version": "5.1.2",
+  "textures": {
+    "Hull_BaseColor_2K.png": {
+      "exists": true,
+      "dimensions": [
+        2048,
+        2048
+      ],
+      "expected_dimensions": [
+        2048,
+        2048
+      ],
+      "relative_path": "//Textures\\Hull_BaseColor_2K.png",
+      "path_resolves": true,
+      "colorspace": "sRGB",
+      "expected_colorspace": "sRGB"
+    },
+    "Hull_Roughness_2K.png": {
+      "exists": true,
+      "dimensions": [
+        2048,
+        2048
+      ],
+      "expected_dimensions": [
+        2048,
+        2048
+      ],
+      "relative_path": "//Textures\\Hull_Roughness_2K.png",
+      "path_resolves": true,
+      "colorspace": "Non-Color",
+      "expected_colorspace": "Non-Color"
+    },
+    "Hull_Metallic_2K.png": {
+      "exists": true,
+      "dimensions": [
+        2048,
+        2048
+      ],
+      "expected_dimensions": [
+        2048,
+        2048
+      ],
+      "relative_path": "//Textures\\Hull_Metallic_2K.png",
+      "path_resolves": true,
+      "colorspace": "Non-Color",
+      "expected_colorspace": "Non-Color"
+    },
+    "Hull_Normal_2K.png": {
+      "exists": true,
+      "dimensions": [
+        2048,
+        2048
+      ],
+      "expected_dimensions": [
+        2048,
+        2048
+      ],
+      "relative_path": "//Textures\\Hull_Normal_2K.png",
+      "path_resolves": true,
+      "colorspace": "Non-Color",
+      "expected_colorspace": "Non-Color"
+    },
+    "Hatch_BaseColor_1K.png": {
+      "exists": true,
+      "dimensions": [
+        1024,
+        1024
+      ],
+      "expected_dimensions": [
+        1024,
+        1024
+      ],
+      "relative_path": "//Textures\\Hatch_BaseColor_1K.png",
+      "path_resolves": true,
+      "colorspace": "sRGB",
+      "expected_colorspace": "sRGB"
+    },
+    "Hatch_Roughness_1K.png": {
+      "exists": true,
+      "dimensions": [
+        1024,
+        1024
+      ],
+      "expected_dimensions": [
+        1024,
+        1024
+      ],
+      "relative_path": "//Textures\\Hatch_Roughness_1K.png",
+      "path_resolves": true,
+      "colorspace": "Non-Color",
+      "expected_colorspace": "Non-Color"
+    },
+    "Hatch_Metallic_1K.png": {
+      "exists": true,
+      "dimensions": [
+        1024,
+        1024
+      ],
+      "expected_dimensions": [
+        1024,
+        1024
+      ],
+      "relative_path": "//Textures\\Hatch_Metallic_1K.png",
+      "path_resolves": true,
+      "colorspace": "Non-Color",
+      "expected_colorspace": "Non-Color"
+    },
+    "Hatch_Normal_1K.png": {
+      "exists": true,
+      "dimensions": [
+        1024,
+        1024
+      ],
+      "expected_dimensions": [
+        1024,
+        1024
+      ],
+      "relative_path": "//Textures\\Hatch_Normal_1K.png",
+      "path_resolves": true,
+      "colorspace": "Non-Color",
+      "expected_colorspace": "Non-Color"
+    },
+    "Hardware_BaseColor_1K.png": {
+      "exists": true,
+      "dimensions": [
+        1024,
+        1024
+      ],
+      "expected_dimensions": [
+        1024,
+        1024
+      ],
+      "relative_path": "//Textures\\Hardware_BaseColor_1K.png",
+      "path_resolves": true,
+      "colorspace": "sRGB",
+      "expected_colorspace": "sRGB"
+    },
+    "Hardware_Roughness_1K.png": {
+      "exists": true,
+      "dimensions": [
+        1024,
+        1024
+      ],
+      "expected_dimensions": [
+        1024,
+        1024
+      ],
+      "relative_path": "//Textures\\Hardware_Roughness_1K.png",
+      "path_resolves": true,
+      "colorspace": "Non-Color",
+      "expected_colorspace": "Non-Color"
+    },
+    "Hardware_Metallic_1K.png": {
+      "exists": true,
+      "dimensions": [
+        1024,
+        1024
+      ],
+      "expected_dimensions": [
+        1024,
+        1024
+      ],
+      "relative_path": "//Textures\\Hardware_Metallic_1K.png",
+      "path_resolves": true,
+      "colorspace": "Non-Color",
+      "expected_colorspace": "Non-Color"
+    },
+    "Hardware_Normal_1K.png": {
+      "exists": true,
+      "dimensions": [
+        1024,
+        1024
+      ],
+      "expected_dimensions": [
+        1024,
+        1024
+      ],
+      "relative_path": "//Textures\\Hardware_Normal_1K.png",
+      "path_resolves": true,
+      "colorspace": "Non-Color",
+      "expected_colorspace": "Non-Color"
+    },
+    "Propeller_BaseColor_1K.png": {
+      "exists": true,
+      "dimensions": [
+        1024,
+        1024
+      ],
+      "expected_dimensions": [
+        1024,
+        1024
+      ],
+      "relative_path": "//Textures\\Propeller_BaseColor_1K.png",
+      "path_resolves": true,
+      "colorspace": "sRGB",
+      "expected_colorspace": "sRGB"
+    },
+    "Propeller_Roughness_1K.png": {
+      "exists": true,
+      "dimensions": [
+        1024,
+        1024
+      ],
+      "expected_dimensions": [
+        1024,
+        1024
+      ],
+      "relative_path": "//Textures\\Propeller_Roughness_1K.png",
+      "path_resolves": true,
+      "colorspace": "Non-Color",
+      "expected_colorspace": "Non-Color"
+    },
+    "Propeller_Metallic_1K.png": {
+      "exists": true,
+      "dimensions": [
+        1024,
+        1024
+      ],
+      "expected_dimensions": [
+        1024,
+        1024
+      ],
+      "relative_path": "//Textures\\Propeller_Metallic_1K.png",
+      "path_resolves": true,
+      "colorspace": "Non-Color",
+      "expected_colorspace": "Non-Color"
+    },
+    "Propeller_Normal_1K.png": {
+      "exists": true,
+      "dimensions": [
+        1024,
+        1024
+      ],
+      "expected_dimensions": [
+        1024,
+        1024
+      ],
+      "relative_path": "//Textures\\Propeller_Normal_1K.png",
+      "path_resolves": true,
+      "colorspace": "Non-Color",
+      "expected_colorspace": "Non-Color"
+    }
+  },
+  "materials": {
+    "M_PBR_Propeller_1K": {
+      "present": true,
+      "image_nodes": [
+        "TEX_BaseColor",
+        "TEX_Metallic",
+        "TEX_Normal",
+        "TEX_Roughness"
+      ],
+      "normal_node_count": 1,
+      "check_passed": true
+    },
+    "M_PBR_Hatch_1K": {
+      "present": true,
+      "image_nodes": [
+        "TEX_BaseColor",
+        "TEX_Metallic",
+        "TEX_Normal",
+        "TEX_Roughness"
+      ],
+      "normal_node_count": 1,
+      "check_passed": true
+    },
+    "M_PBR_Hull_2K": {
+      "present": true,
+      "image_nodes": [
+        "TEX_BaseColor",
+        "TEX_Metallic",
+        "TEX_Normal",
+        "TEX_Roughness"
+      ],
+      "normal_node_count": 1,
+      "check_passed": true
+    },
+    "M_PBR_Hardware_1K": {
+      "present": true,
+      "image_nodes": [
+        "TEX_BaseColor",
+        "TEX_Metallic",
+        "TEX_Normal",
+        "TEX_Roughness"
+      ],
+      "normal_node_count": 1,
+      "check_passed": true
+    }
+  },
+  "blend_assignments": {
+    "SM_Hull_Main": {
+      "assigned": [
+        "M_PBR_Hull_2K"
+      ],
+      "expected": "M_PBR_Hull_2K",
+      "passed": true
+    },
+    "SM_Sail": {
+      "assigned": [
+        "M_PBR_Hull_2K"
+      ],
+      "expected": "M_PBR_Hull_2K",
+      "passed": true
+    },
+    "SM_EscapeHatch_Lid": {
+      "assigned": [
+        "M_PBR_Hatch_1K"
+      ],
+      "expected": "M_PBR_Hatch_1K",
+      "passed": true
+    },
+    "SM_EscapeHatch_Rim": {
+      "assigned": [
+        "M_PBR_Hatch_1K"
+      ],
+      "expected": "M_PBR_Hatch_1K",
+      "passed": true
+    },
+    "SM_EscapeHatch_Hinge": {
+      "assigned": [
+        "M_PBR_Hardware_1K"
+      ],
+      "expected": "M_PBR_Hardware_1K",
+      "passed": true
+    },
+    "SM_EscapeHatch_LockingWheel": {
+      "assigned": [
+        "M_PBR_Hardware_1K"
+      ],
+      "expected": "M_PBR_Hardware_1K",
+      "passed": true
+    },
+    "SM_Mast_Periscopic": {
+      "assigned": [
+        "M_PBR_Hardware_1K"
+      ],
+      "expected": "M_PBR_Hardware_1K",
+      "passed": true
+    },
+    "SM_Propeller_Hub": {
+      "assigned": [
+        "M_PBR_Propeller_1K"
+      ],
+      "expected": "M_PBR_Propeller_1K",
+      "passed": true
+    },
+    "SM_Propeller_Blade_01": {
+      "assigned": [
+        "M_PBR_Propeller_1K"
+      ],
+      "expected": "M_PBR_Propeller_1K",
+      "passed": true
+    }
+  },
+  "blend_checks": {
+    "blend_exists": true,
+    "four_pbr_materials_present": true,
+    "all_visible_export_meshes_have_uvs": true,
+    "no_railing_recreated": true,
+    "lid_separate": true,
+    "lid_pivot_preserved": true,
+    "open_action_preserved": true,
+    "close_action_preserved": true
+  },
+  "renders": {
+    "Submarine_PBR_Complete.png": true,
+    "EscapeHatch_PBR_Closeup.png": true,
+    "EscapeHatch_PBR_Open.png": true,
+    "EscapeHatch_PBR_Closed.png": true
+  },
+  "fbx": {
+    "checks": {
+      "fbx_exists": true,
+      "expected_mesh_count": true,
+      "four_material_slots_roundtrip": true,
+      "lid_pivot_roundtrip": true,
+      "open_close_animations_roundtrip": true,
+      "no_railing_roundtrip": true
+    },
+    "mesh_count": 62,
+    "material_names": [
+      "MAT_Final_Watertight_Rubber",
+      "MAT_Hatch_Interior_WarmLight",
+      "M_PBR_Hardware_1K",
+      "M_PBR_Hatch_1K",
+      "M_PBR_Hull_2K",
+      "M_PBR_Propeller_1K"
+    ],
+    "assignments": {
+      "SM_Hull_Main": {
+        "assigned": [
+          "M_PBR_Hull_2K"
+        ],
+        "expected": "M_PBR_Hull_2K",
+        "passed": true
+      },
+      "SM_Sail": {
+        "assigned": [
+          "M_PBR_Hull_2K"
+        ],
+        "expected": "M_PBR_Hull_2K",
+        "passed": true
+      },
+      "SM_EscapeHatch_Lid": {
+        "assigned": [
+          "M_PBR_Hatch_1K"
+        ],
+        "expected": "M_PBR_Hatch_1K",
+        "passed": true
+      },
+      "SM_EscapeHatch_Rim": {
+        "assigned": [
+          "M_PBR_Hatch_1K"
+        ],
+        "expected": "M_PBR_Hatch_1K",
+        "passed": true
+      },
+      "SM_EscapeHatch_Hinge": {
+        "assigned": [
+          "M_PBR_Hardware_1K"
+        ],
+        "expected": "M_PBR_Hardware_1K",
+        "passed": true
+      },
+      "SM_EscapeHatch_LockingWheel": {
+        "assigned": [
+          "M_PBR_Hardware_1K"
+        ],
+        "expected": "M_PBR_Hardware_1K",
+        "passed": true
+      },
+      "SM_Mast_Periscopic": {
+        "assigned": [
+          "M_PBR_Hardware_1K"
+        ],
+        "expected": "M_PBR_Hardware_1K",
+        "passed": true
+      },
+      "SM_Propeller_Hub": {
+        "assigned": [
+          "M_PBR_Propeller_1K"
+        ],
+        "expected": "M_PBR_Propeller_1K",
+        "passed": true
+      },
+      "SM_Propeller_Blade_01": {
+        "assigned": [
+          "M_PBR_Propeller_1K"
+        ],
+        "expected": "M_PBR_Propeller_1K",
+        "passed": true
+      }
+    },
+    "actions": [
+      "SM_EscapeHatch_Lid|SM_EscapeHatch_Lid|EscapeHatch_Close",
+      "SM_EscapeHatch_Lid|SM_EscapeHatch_Lid|EscapeHatch_Open"
+    ],
+    "binary_texture_references": {
+      "Hull_BaseColor_2K.png": true,
+      "Hull_Roughness_2K.png": true,
+      "Hull_Metallic_2K.png": true,
+      "Hull_Normal_2K.png": true,
+      "Hatch_BaseColor_1K.png": true,
+      "Hatch_Roughness_1K.png": true,
+      "Hatch_Metallic_1K.png": true,
+      "Hatch_Normal_1K.png": true,
+      "Hardware_BaseColor_1K.png": true,
+      "Hardware_Roughness_1K.png": true,
+      "Hardware_Metallic_1K.png": true,
+      "Hardware_Normal_1K.png": true,
+      "Propeller_BaseColor_1K.png": true,
+      "Propeller_Roughness_1K.png": true,
+      "Propeller_Metallic_1K.png": true,
+      "Propeller_Normal_1K.png": true
+    },
+    "all_texture_filenames_referenced": true
+  },
+  "all_checks_passed": true
+}

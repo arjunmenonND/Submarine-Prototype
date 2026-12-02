@@ -1,0 +1,42 @@
+{
+  "blender_version": "5.1.2",
+  "source": "C:\\Users\\menon\\Downloads\\Sub\\Final_Prototype\\Handrail_Corrected\\Submarine_Final_Prototype_HandrailCorrected.blend",
+  "source_overwritten": false,
+  "output_blend": "C:\\Users\\menon\\Downloads\\Sub\\Final_Prototype\\NoRailing\\Submarine_Final_Prototype_NoRailing.blend",
+  "output_fbx": "C:\\Users\\menon\\Downloads\\Sub\\Final_Prototype\\NoRailing\\Submarine_Final_Prototype_NoRailing.fbx",
+  "removed_railing_only_objects": [
+    "SM_EscapeHatch_ProtectiveHandrails",
+    "SM_EscapeHatch_ProtectiveHandrails_Rectangular_PreCorrection",
+    "Handrail_Correction_Camera",
+    "Handrail_Correction_Light_1",
+    "Handrail_Correction_Light_2",
+    "Handrail_Correction_Light_3"
+  ],
+  "remaining_handrail_objects": [],
+  "protected_components_present": [
+    "SM_Hull_Main",
+    "SM_Sail",
+    "SM_Propeller_Hub",
+    "SM_EscapeHatch_Rim",
+    "SM_EscapeHatch_Lid",
+    "SM_EscapeHatch_Hinge",
+    "SM_EscapeHatch_LockingWheel",
+    "SM_EscapeHatch_HydraulicCylinder",
+    "SM_EscapeHatch_HydraulicRod",
+    "SM_EscapeHatch_AccessShaft",
+    "SM_EscapeHatch_Ladder"
+  ],
+  "open_action_present": true,
+  "close_action_present": true,
+  "lid_pivot": [
+    0.73,
+    -1.65,
+    1.31
+  ],
+  "export_node_count": 64,
+  "screenshots": [
+    "C:\\Users\\menon\\Downloads\\Sub\\Final_Prototype\\NoRailing\\Submarine_NoRailing_ThreeQuarter.png",
+    "C:\\Users\\menon\\Downloads\\Sub\\Final_Prototype\\NoRailing\\EscapeHatch_NoRailing_Open.png",
+    "C:\\Users\\menon\\Downloads\\Sub\\Final_Prototype\\NoRailing\\EscapeHatch_NoRailing_Closed.png"
+  ]
+}

@@ -1,0 +1,184 @@
+{
+  "blender_version": "5.1.2",
+  "blend": {
+    "checks": {
+      "blend_exists": true,
+      "all_named_components_present": true,
+      "submarine_geometry_preserved": true,
+      "hidden_hull_backup_present": true,
+      "open_action_present": true,
+      "close_action_present": true,
+      "lid_is_separate_mesh": true,
+      "wheel_parented_to_lid": true,
+      "all_hatch_meshes_have_uvs": true,
+      "open_animation_angles_correct": true,
+      "lid_children_follow_animation": true,
+      "fully_open_lid_clears_sail": true,
+      "close_animation_angles_correct": true,
+      "hinge_pivot_correct": true,
+      "genuine_hull_opening": true
+    },
+    "open_angles_degrees": {
+      "1": 0.0,
+      "30": 45.0,
+      "60": 100.0
+    },
+    "close_angles_degrees": {
+      "1": 100.0,
+      "30": 45.0,
+      "60": 0.0
+    },
+    "lid_hinge_pivot": [
+      0.73,
+      -1.65,
+      1.31
+    ],
+    "wheel_motion_m": 1.14664,
+    "opening_center_ray_hit_z": -0.095,
+    "hull_polygons": 4339,
+    "hatch_polygons": 2426
+  },
+  "full_fbx": {
+    "report": {
+      "path": "C:\\Users\\menon\\Downloads\\Sub\\Improved\\Hatch_Final\\Submarine_With_Hatch.fbx",
+      "exists": true,
+      "mesh_count": 54,
+      "mesh_names": [
+        "DTL_Deck_Hatch_01",
+        "DTL_Deck_Hatch_02",
+        "DTL_Deck_Hatch_03",
+        "DTL_Deck_Hatch_04",
+        "DTL_Deck_Hatch_05",
+        "DTL_Hull_Ring_01",
+        "DTL_Hull_Ring_02",
+        "DTL_Hull_Ring_03",
+        "DTL_Hull_Ring_04",
+        "DTL_Hull_Ring_05",
+        "DTL_Hull_Ring_06",
+        "DTL_Hull_Ring_07",
+        "DTL_Hull_Ring_08",
+        "DTL_Side_Recess_Port",
+        "DTL_Side_Recess_Starboard",
+        "DTL_Vent_Port_01",
+        "DTL_Vent_Port_02",
+        "DTL_Vent_Port_03",
+        "DTL_Vent_Starboard_01",
+        "DTL_Vent_Starboard_02",
+        "DTL_Vent_Starboard_03",
+        "SM_BowPlane_Port",
+        "SM_BowPlane_Starboard",
+        "SM_EscapeHatch_AccessShaft",
+        "SM_EscapeHatch_Hinge",
+        "SM_EscapeHatch_HydraulicSupport",
+        "SM_EscapeHatch_Ladder",
+        "SM_EscapeHatch_Lid",
+        "SM_EscapeHatch_LockingHandles",
+        "SM_EscapeHatch_LockingWheel",
+        "SM_EscapeHatch_Rim",
+        "SM_Hull_Main",
+        "SM_Mast_Antenna_A",
+        "SM_Mast_Antenna_B",
+        "SM_Mast_Periscopic",
+        "SM_Mast_Periscopic_Head",
+        "SM_Mast_Snorkel",
+        "SM_Propeller_Blade_01",
+        "SM_Propeller_Blade_02",
+        "SM_Propeller_Blade_03",
+        "SM_Propeller_Blade_04",
+        "SM_Propeller_Blade_05",
+        "SM_Propeller_Blade_06",
+        "SM_Propeller_Cap",
+        "SM_Propeller_Hub",
+        "SM_Propeller_Shaft",
+        "SM_Rudder_Lower",
+        "SM_Rudder_Upper",
+        "SM_Sail",
+        "SM_SailPlane_Port",
+        "SM_SailPlane_Starboard",
+        "SM_Sail_Fairing",
+        "SM_SternPlane_Port",
+        "SM_SternPlane_Starboard"
+      ],
+      "materials": [
+        "MAT_Hatch_Hardware_Metal",
+        "MAT_Hatch_Ladder_Steel",
+        "MAT_Hatch_Lid_NavalGrey",
+        "MAT_Hatch_Rim_DarkMetal",
+        "MAT_Hatch_Shaft_Industrial",
+        "MAT_Hull_Detail",
+        "MAT_Hull_NavalCharcoal",
+        "MAT_Masts_DarkMetal",
+        "MAT_Panel_Seam",
+        "MAT_Propeller_Bronze",
+        "MAT_Sail_NavalCharcoal"
+      ]
+    },
+    "checks": {
+      "file_exists": true,
+      "all_hatch_components_present": true,
+      "submarine_present": true,
+      "expected_mesh_count": true,
+      "backup_not_exported": true
+    }
+  },
+  "lid_fbx": {
+    "report": {
+      "path": "C:\\Users\\menon\\Downloads\\Sub\\Improved\\Hatch_Final\\SM_EscapeHatch_Lid.fbx",
+      "exists": true,
+      "mesh_count": 3,
+      "mesh_names": [
+        "SM_EscapeHatch_Lid",
+        "SM_EscapeHatch_LockingHandles",
+        "SM_EscapeHatch_LockingWheel"
+      ],
+      "materials": [
+        "MAT_Hatch_Hardware_Metal",
+        "MAT_Hatch_Lid_NavalGrey"
+      ],
+      "lid_location_after_roundtrip": [
+        0.73,
+        -1.65,
+        1.31
+      ]
+    },
+    "checks": {
+      "file_exists": true,
+      "contains_only_movable_parts": true,
+      "expected_mesh_count": true,
+      "lid_pivot_roundtrip": true
+    }
+  },
+  "base_fbx": {
+    "report": {
+      "path": "C:\\Users\\menon\\Downloads\\Sub\\Improved\\Hatch_Final\\SM_EscapeHatch_Base.fbx",
+      "exists": true,
+      "mesh_count": 5,
+      "mesh_names": [
+        "SM_EscapeHatch_AccessShaft",
+        "SM_EscapeHatch_Hinge",
+        "SM_EscapeHatch_HydraulicSupport",
+        "SM_EscapeHatch_Ladder",
+        "SM_EscapeHatch_Rim"
+      ],
+      "materials": [
+        "MAT_Hatch_Hardware_Metal",
+        "MAT_Hatch_Ladder_Steel",
+        "MAT_Hatch_Rim_DarkMetal",
+        "MAT_Hatch_Shaft_Industrial"
+      ]
+    },
+    "checks": {
+      "file_exists": true,
+      "contains_only_stationary_parts": true,
+      "expected_mesh_count": true
+    }
+  },
+  "renders": {
+    "Hatch_Closed.png": true,
+    "Hatch_Partially_Open.png": true,
+    "Hatch_Fully_Open.png": true,
+    "Hatch_Ladder_Closeup.png": true,
+    "Submarine_With_Hatch_Perspective.png": true
+  },
+  "all_checks_passed": true
+}

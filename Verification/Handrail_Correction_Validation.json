@@ -1,0 +1,47 @@
+{
+  "blender_version": "5.1.2",
+  "blend_checks": {
+    "blend_exists": true,
+    "corrected_rail_present": true,
+    "rectangular_rail_archived_hidden": true,
+    "rail_entirely_on_lid_opening_side": true,
+    "forward_and_opposite_sides_clear": true,
+    "fully_open_lid_clearance": true,
+    "preserved_components_present": true,
+    "open_and_close_actions_preserved": true,
+    "hydraulic_constraints_preserved": true,
+    "ladder_and_shaft_stationary": true,
+    "rail_has_uvs": true
+  },
+  "fbx_checks": {
+    "fbx_exists": true,
+    "corrected_rail_roundtrip": true,
+    "old_rectangular_rail_not_exported": true,
+    "expected_mesh_count": true,
+    "preserved_components_roundtrip": true,
+    "animations_roundtrip": true
+  },
+  "render_checks": {
+    "reference_angle_exists": true,
+    "top_down_exists": true
+  },
+  "rail_bounds": {
+    "min": [
+      1.415,
+      -2.60317,
+      1.1475
+    ],
+    "max": [
+      1.685,
+      -0.69683,
+      2.42342
+    ]
+  },
+  "fully_open_lid_clearance_m": 0.30822,
+  "fbx_mesh_count": 63,
+  "fbx_actions": [
+    "SM_EscapeHatch_Lid|SM_EscapeHatch_Lid|EscapeHatch_Close",
+    "SM_EscapeHatch_Lid|SM_EscapeHatch_Lid|EscapeHatch_Open"
+  ],
+  "all_checks_passed": true
+}

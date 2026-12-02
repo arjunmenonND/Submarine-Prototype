@@ -1,0 +1,66 @@
+{
+  "blender_version": "5.1.2",
+  "requested_source": "C:\\Users\\menon\\Downloads\\Sub\\Submarine_Prototype.blend",
+  "requested_source_contains_hatch": false,
+  "actual_upgrade_source": "C:\\Users\\menon\\Downloads\\Sub\\Improved\\Hatch_Final\\Submarine_With_Hatch.blend",
+  "sources_overwritten": false,
+  "reference": "C:\\Users\\menon\\Downloads\\Submarine Escape Hatch Blueprint Upgrade.png",
+  "output_blend": "C:\\Users\\menon\\Downloads\\Sub\\Final_Prototype\\Submarine_Final_Prototype.blend",
+  "output_fbx": "C:\\Users\\menon\\Downloads\\Sub\\Final_Prototype\\Submarine_Final_Prototype.fbx",
+  "render_paths": {
+    "submarine": "C:\\Users\\menon\\Downloads\\Sub\\Final_Prototype\\Submarine_ThreeQuarter.png",
+    "closed": "C:\\Users\\menon\\Downloads\\Sub\\Final_Prototype\\Hatch_Closed.png",
+    "partial": "C:\\Users\\menon\\Downloads\\Sub\\Final_Prototype\\Hatch_Partially_Open.png",
+    "open": "C:\\Users\\menon\\Downloads\\Sub\\Final_Prototype\\Hatch_Fully_Open.png",
+    "hydraulic": "C:\\Users\\menon\\Downloads\\Sub\\Final_Prototype\\Hatch_Hydraulic_Closeup.png",
+    "ladder": "C:\\Users\\menon\\Downloads\\Sub\\Final_Prototype\\Hatch_TopDown_Ladder.png"
+  },
+  "export_node_count": 65,
+  "export_mesh_count": 63,
+  "hatch_position": [
+    0.0,
+    -1.65,
+    1.14
+  ],
+  "lid_hinge_pivot": [
+    0.73,
+    -1.65,
+    1.31
+  ],
+  "open_action": true,
+  "close_action": true,
+  "hydraulic_constraints": {
+    "cylinder": [
+      "Track_Lid_Attachment"
+    ],
+    "rod": [
+      "Extend_To_Lid"
+    ]
+  },
+  "materials": [
+    "MAT_Final_Hatch_Lid",
+    "MAT_Final_Hatch_Rim",
+    "MAT_Final_Hatch_Hardware",
+    "MAT_Final_Stainless_Handrail",
+    "MAT_Final_Watertight_Rubber",
+    "MAT_Final_Shaft_Industrial",
+    "MAT_Final_Ladder_Steel",
+    "MAT_Final_Hydraulic_Housing",
+    "MAT_Final_Hydraulic_Piston",
+    "MAT_Hatch_Interior_WarmLight"
+  ],
+  "new_objects": [
+    "SM_EscapeHatch_WatertightSeal",
+    "SM_EscapeHatch_LockingClamps",
+    "SM_EscapeHatch_Lid_ReinforcingRing",
+    "SM_EscapeHatch_Lid_Bolts",
+    "SM_EscapeHatch_AccessShaft",
+    "SM_EscapeHatch_Ladder",
+    "SM_EscapeHatch_InteriorLights",
+    "SM_EscapeHatch_ProtectiveHandrails",
+    "SM_EscapeHatch_HydraulicSupport",
+    "SM_EscapeHatch_HydraulicCylinder",
+    "SM_EscapeHatch_HydraulicRod",
+    "SM_EscapeHatch_HydraulicLidPivot"
+  ]
+}

@@ -1,0 +1,4074 @@
+{
+  "blender_version": "5.1.2",
+  "source": "C:\\Users\\menon\\Downloads\\Sub\\Improved\\Submarine_Improved.blend",
+  "scene_unit_scale": 1.0,
+  "mesh_count": 79,
+  "materials": [
+    "MAT_Hull_Detail",
+    "MAT_Hull_MatteCharcoal",
+    "MAT_Hull_NavalCharcoal",
+    "MAT_Masts_DarkMetal",
+    "MAT_Masts_MutedMetal",
+    "MAT_Panel_Seam",
+    "MAT_Propeller_Bronze",
+    "MAT_Propeller_MutedMetal",
+    "MAT_Sail_DeepCharcoal",
+    "MAT_Sail_NavalCharcoal",
+    "MAT_Validation_Floor",
+    "Material.001",
+    "Material.002"
+  ],
+  "key_objects": {
+    "SM_Hull_Main": {
+      "name": "SM_Hull_Main",
+      "collection": [
+        "IMPROVED_EXTERIOR"
+      ],
+      "location": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "bounds": {
+        "min": [
+          -1.27,
+          -8.28,
+          -1.2011
+        ],
+        "max": [
+          1.27,
+          8.38,
+          1.1611
+        ],
+        "dimensions": [
+          2.54,
+          16.66,
+          2.3622
+        ]
+      },
+      "vertices": 4352,
+      "polygons": 4290,
+      "materials": [
+        "MAT_Hull_NavalCharcoal"
+      ],
+      "uv_layers": 1,
+      "hidden_viewport": false,
+      "hidden_render": false
+    },
+    "SM_Sail": {
+      "name": "SM_Sail",
+      "collection": [
+        "IMPROVED_EXTERIOR"
+      ],
+      "location": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "bounds": {
+        "min": [
+          -0.62931,
+          -0.30726,
+          1.06
+        ],
+        "max": [
+          0.62931,
+          2.80726,
+          2.48
+        ],
+        "dimensions": [
+          1.25863,
+          3.11453,
+          1.42
+        ]
+      },
+      "vertices": 488,
+      "polygons": 486,
+      "materials": [
+        "MAT_Sail_NavalCharcoal"
+      ],
+      "uv_layers": 1,
+      "hidden_viewport": false,
+      "hidden_render": false
+    },
+    "SM_Sail_Fairing": {
+      "name": "SM_Sail_Fairing",
+      "collection": [
+        "IMPROVED_EXTERIOR"
+      ],
+      "location": [
+        0.0,
+        1.25,
+        1.08
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "bounds": {
+        "min": [
+          -0.76,
+          -0.575,
+          0.82
+        ],
+        "max": [
+          0.76,
+          3.075,
+          1.34
+        ],
+        "dimensions": [
+          1.52,
+          3.65,
+          0.52
+        ]
+      },
+      "vertices": 1106,
+      "polygons": 1152,
+      "materials": [
+        "MAT_Sail_NavalCharcoal"
+      ],
+      "uv_layers": 1,
+      "hidden_viewport": false,
+      "hidden_render": false
+    },
+    "SM_Rudder_Upper": {
+      "name": "SM_Rudder_Upper",
+      "collection": [
+        "IMPROVED_EXTERIOR"
+      ],
+      "location": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "bounds": {
+        "min": [
+          -0.06,
+          -7.34517,
+          0.48842
+        ],
+        "max": [
+          0.06,
+          -6.31011,
+          1.95
+        ],
+        "dimensions": [
+          0.12,
+          1.03506,
+          1.46158
+        ]
+      },
+      "vertices": 96,
+      "polygons": 98,
+      "materials": [
+        "MAT_Hull_NavalCharcoal"
+      ],
+      "uv_layers": 1,
+      "hidden_viewport": false,
+      "hidden_render": false
+    },
+    "SM_Rudder_Lower": {
+      "name": "SM_Rudder_Lower",
+      "collection": [
+        "IMPROVED_EXTERIOR"
+      ],
+      "location": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "bounds": {
+        "min": [
+          -0.06,
+          -7.34517,
+          -1.95
+        ],
+        "max": [
+          0.06,
+          -6.31011,
+          -0.48842
+        ],
+        "dimensions": [
+          0.12,
+          1.03506,
+          1.46158
+        ]
+      },
+      "vertices": 96,
+      "polygons": 98,
+      "materials": [
+        "MAT_Hull_NavalCharcoal"
+      ],
+      "uv_layers": 1,
+      "hidden_viewport": false,
+      "hidden_render": false
+    },
+    "SM_Propeller_Hub": {
+      "name": "SM_Propeller_Hub",
+      "collection": [
+        "IMPROVED_EXTERIOR"
+      ],
+      "location": [
+        0.0,
+        -8.78,
+        -0.02
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "bounds": {
+        "min": [
+          -0.26,
+          -9.04,
+          -0.28
+        ],
+        "max": [
+          0.26,
+          -8.52,
+          0.24
+        ],
+        "dimensions": [
+          0.52,
+          0.52,
+          0.52
+        ]
+      },
+      "vertices": 482,
+      "polygons": 512,
+      "materials": [
+        "MAT_Propeller_Bronze"
+      ],
+      "uv_layers": 1,
+      "hidden_viewport": false,
+      "hidden_render": false
+    },
+    "SM_BowPlane_Port": {
+      "name": "SM_BowPlane_Port",
+      "collection": [
+        "IMPROVED_EXTERIOR"
+      ],
+      "location": [
+        0.0,
+        0.0,
+        0.02
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "bounds": {
+        "min": [
+          -1.71537,
+          4.55404,
+          -0.0275
+        ],
+        "max": [
+          -0.71987,
+          5.56093,
+          0.0675
+        ],
+        "dimensions": [
+          0.9955,
+          1.00689,
+          0.095
+        ]
+      },
+      "vertices": 96,
+      "polygons": 98,
+      "materials": [
+        "MAT_Hull_NavalCharcoal"
+      ],
+      "uv_layers": 1,
+      "hidden_viewport": false,
+      "hidden_render": false
+    },
+    "SM_SternPlane_Port": {
+      "name": "SM_SternPlane_Port",
+      "collection": [
+        "IMPROVED_EXTERIOR"
+      ],
+      "location": [
+        0.0,
+        0.0,
+        -0.03
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "bounds": {
+        "min": [
+          -2.11518,
+          -7.22643,
+          -0.0775
+        ],
+        "max": [
+          -0.60904,
+          -6.1352,
+          0.0175
+        ],
+        "dimensions": [
+          1.50614,
+          1.09123,
+          0.095
+        ]
+      },
+      "vertices": 96,
+      "polygons": 98,
+      "materials": [
+        "MAT_Hull_NavalCharcoal"
+      ],
+      "uv_layers": 1,
+      "hidden_viewport": false,
+      "hidden_render": false
+    },
+    "SM_SailPlane_Port": {
+      "name": "SM_SailPlane_Port",
+      "collection": [
+        "IMPROVED_EXTERIOR"
+      ],
+      "location": [
+        0.0,
+        0.0,
+        1.75
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "bounds": {
+        "min": [
+          -1.47489,
+          0.85301,
+          1.7025
+        ],
+        "max": [
+          -0.42497,
+          1.62333,
+          1.7975
+        ],
+        "dimensions": [
+          1.04992,
+          0.77032,
+          0.095
+        ]
+      },
+      "vertices": 96,
+      "polygons": 98,
+      "materials": [
+        "MAT_Hull_NavalCharcoal"
+      ],
+      "uv_layers": 1,
+      "hidden_viewport": false,
+      "hidden_render": false
+    }
+  },
+  "all_meshes": [
+    {
+      "name": "Plane.002",
+      "collection": [
+        "SOURCE_PRESERVED"
+      ],
+      "location": [
+        -0.27414,
+        -8.10675,
+        0.43331
+      ],
+      "rotation": [
+        2.18456,
+        -1.98956,
+        -0.23395
+      ],
+      "scale": [
+        0.36947,
+        0.27346,
+        0.07045
+      ],
+      "bounds": {
+        "min": [
+          -1.08734,
+          -0.82404,
+          -0.49028
+        ],
+        "max": [
+          1.01681,
+          0.79783,
+          0.41848
+        ],
+        "dimensions": [
+          2.10415,
+          1.62187,
+          0.90875
+        ]
+      },
+      "vertices": 1258,
+      "polygons": 1256,
+      "materials": [
+        "MAT_Propeller_MutedMetal"
+      ],
+      "uv_layers": 1,
+      "hidden_viewport": false,
+      "hidden_render": true
+    },
+    {
+      "name": "Cylinder.020",
+      "collection": [
+        "SOURCE_PRESERVED"
+      ],
+      "location": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        1.5708,
+        -0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "bounds": {
+        "min": [
+          -0.05148,
+          0.4102,
+          6.22456
+        ],
+        "max": [
+          0.05605,
+          1.71906,
+          6.99956
+        ],
+        "dimensions": [
+          0.10753,
+          1.30886,
+          0.775
+        ]
+      },
+      "vertices": 64,
+      "polygons": 34,
+      "materials": [
+        "MAT_Hull_MatteCharcoal"
+      ],
+      "uv_layers": 1,
+      "hidden_viewport": false,
+      "hidden_render": true
+    },
+    {
+      "name": "Cube",
+      "collection": [
+        "SOURCE_PRESERVED"
+      ],
+      "location": [
+        -0.0,
+        -0.34896,
+        0.88502
+      ],
+      "rotation": [
+        -0.0,
+        0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "bounds": {
+        "min": [
+          -0.50604,
+          -4.1932,
+          -0.16465
+        ],
+        "max": [
+          0.50604,
+          4.1932,
+          0.16465
+        ],
+        "dimensions": [
+          1.01208,
+          8.38641,
+          0.3293
+        ]
+      },
+      "vertices": 184,
+      "polygons": 166,
+      "materials": [
+        "MAT_Hull_MatteCharcoal"
+      ],
+      "uv_layers": 1,
+      "hidden_viewport": false,
+      "hidden_render": true
+    },
+    {
+      "name": "Cylinder.018",
+      "collection": [
+        "SOURCE_PRESERVED"
+      ],
+      "location": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        1.5708,
+        -0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "bounds": {
+        "min": [
+          -1.58085,
+          -0.06738,
+          6.22322
+        ],
+        "max": [
+          -0.4061,
+          0.04015,
+          6.99822
+        ],
+        "dimensions": [
+          1.17475,
+          0.10753,
+          0.775
+        ]
+      },
+      "vertices": 64,
+      "polygons": 34,
+      "materials": [
+        "MAT_Hull_MatteCharcoal"
+      ],
+      "uv_layers": 1,
+      "hidden_viewport": false,
+      "hidden_render": true
+    },
+    {
+      "name": "Cylinder.013",
+      "collection": [
+        "SOURCE_PRESERVED"
+      ],
+      "location": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        1.5708,
+        -0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "bounds": {
+        "min": [
+          0.07154,
+          0.89113,
+          -0.82123
+        ],
+        "max": [
+          0.43465,
+          1.31866,
+          0.4052
+        ],
+        "dimensions": [
+          0.36311,
+          0.42752,
+          1.22644
+        ]
+      },
+      "vertices": 924,
+      "polygons": 890,
+      "materials": [
+        "MAT_Hull_MatteCharcoal"
+      ],
+      "uv_layers": 1,
+      "hidden_viewport": false,
+      "hidden_render": true
+    },
+    {
+      "name": "Cylinder.001",
+      "collection": [
+        "SOURCE_PRESERVED"
+      ],
+      "location": [
+        0.0,
+        -8.25534,
+        0.00328
+      ],
+      "rotation": [
+        1.5708,
+        -0.0,
+        0.0
+      ],
+      "scale": [
+        0.18284,
+        0.18284,
+        0.79298
+      ],
+      "bounds": {
+        "min": [
+          -1.04009,
+          -1.00578,
+          -0.66984
+        ],
+        "max": [
+          0.9906,
+          0.99907,
+          0.18925
+        ],
+        "dimensions": [
+          2.03069,
+          2.00485,
+          0.8591
+        ]
+      },
+      "vertices": 8491,
+      "polygons": 8577,
+      "materials": [
+        "MAT_Propeller_MutedMetal"
+      ],
+      "uv_layers": 1,
+      "hidden_viewport": false,
+      "hidden_render": true
+    },
+    {
+      "name": "Cylinder.008",
+      "collection": [
+        "SOURCE_PRESERVED"
+      ],
+      "location": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        1.5708,
+        -0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "bounds": {
+        "min": [
+          -0.10353,
+          0.93002,
+          -3.71195
+        ],
+        "max": [
+          0.10353,
+          1.18983,
+          -3.5049
+        ],
+        "dimensions": [
+          0.20705,
+          0.25981,
+          0.20705
+        ]
+      },
+      "vertices": 160,
+      "polygons": 130,
+      "materials": [
+        "MAT_Hull_MatteCharcoal"
+      ],
+      "uv_layers": 1,
+      "hidden_viewport": false,
+      "hidden_render": true
+    },
+    {
+      "name": "Plane.005",
+      "collection": [
+        "SOURCE_PRESERVED"
+      ],
+      "location": [
+        -0.4937,
+        -8.10675,
+        -0.12456
+      ],
+      "rotation": [
+        -1.18033,
+        0.09401,
+        3.04677
+      ],
+      "scale": [
+        0.36947,
+        0.27346,
+        0.07045
+      ],
+      "bounds": {
+        "min": [
+          -1.08734,
+          -0.82404,
+          -0.49028
+        ],
+        "max": [
+          1.01681,
+          0.79783,
+          0.41848
+        ],
+        "dimensions": [
+          2.10415,
+          1.62187,
+          0.90875
+        ]
+      },
+      "vertices": 1258,
+      "polygons": 1256,
+      "materials": [
+        "MAT_Propeller_MutedMetal"
+      ],
+      "uv_layers": 1,
+      "hidden_viewport": false,
+      "hidden_render": true
+    },
+    {
+      "name": "Cylinder.011",
+      "collection": [
+        "SOURCE_PRESERVED"
+      ],
+      "location": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        1.5708,
+        -0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "bounds": {
+        "min": [
+          -1.20155,
+          1.38462,
+          -2.72536
+        ],
+        "max": [
+          -0.3268,
+          1.49215,
+          -1.95036
+        ],
+        "dimensions": [
+          0.87475,
+          0.10753,
+          0.775
+        ]
+      },
+      "vertices": 64,
+      "polygons": 34,
+      "materials": [
+        "MAT_Hull_MatteCharcoal"
+      ],
+      "uv_layers": 1,
+      "hidden_viewport": false,
+      "hidden_render": true
+    },
+    {
+      "name": "Cylinder.019",
+      "collection": [
+        "SOURCE_PRESERVED"
+      ],
+      "location": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        1.5708,
+        -0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "bounds": {
+        "min": [
+          -0.05148,
+          -1.70851,
+          6.22456
+        ],
+        "max": [
+          0.05605,
+          -0.39965,
+          6.99956
+        ],
+        "dimensions": [
+          0.10753,
+          1.30886,
+          0.775
+        ]
+      },
+      "vertices": 64,
+      "polygons": 34,
+      "materials": [
+        "MAT_Hull_MatteCharcoal"
+      ],
+      "uv_layers": 1,
+      "hidden_viewport": false,
+      "hidden_render": true
+    },
+    {
+      "name": "Cylinder.014",
+      "collection": [
+        "SOURCE_PRESERVED"
+      ],
+      "location": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        1.5708,
+        -0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "bounds": {
+        "min": [
+          -0.0803,
+          1.00706,
+          1.81459
+        ],
+        "max": [
+          0.0803,
+          1.06577,
+          1.97519
+        ],
+        "dimensions": [
+          0.1606,
+          0.05871,
+          0.1606
+        ]
+      },
+      "vertices": 64,
+      "polygons": 34,
+      "materials": [
+        "MAT_Hull_MatteCharcoal"
+      ],
+      "uv_layers": 1,
+      "hidden_viewport": false,
+      "hidden_render": true
+    },
+    {
+      "name": "Plane.004",
+      "collection": [
+        "SOURCE_PRESERVED"
+      ],
+      "location": [
+        -0.03098,
+        -8.10675,
+        -0.50576
+      ],
+      "rotation": [
+        1.5708,
+        1.80964,
+        -0.40982
+      ],
+      "scale": [
+        0.36947,
+        0.27346,
+        0.07045
+      ],
+      "bounds": {
+        "min": [
+          -1.08734,
+          -0.82404,
+          -0.49028
+        ],
+        "max": [
+          1.01681,
+          0.79783,
+          0.41848
+        ],
+        "dimensions": [
+          2.10415,
+          1.62187,
+          0.90875
+        ]
+      },
+      "vertices": 1258,
+      "polygons": 1256,
+      "materials": [
+        "MAT_Propeller_MutedMetal"
+      ],
+      "uv_layers": 1,
+      "hidden_viewport": false,
+      "hidden_render": true
+    },
+    {
+      "name": "Cylinder.009",
+      "collection": [
+        "SOURCE_PRESERVED"
+      ],
+      "location": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        1.5708,
+        -0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "bounds": {
+        "min": [
+          -0.07281,
+          0.97728,
+          -4.17898
+        ],
+        "max": [
+          0.07281,
+          1.2371,
+          -4.03337
+        ],
+        "dimensions": [
+          0.14562,
+          0.25981,
+          0.14562
+        ]
+      },
+      "vertices": 96,
+      "polygons": 66,
+      "materials": [
+        "MAT_Hull_MatteCharcoal"
+      ],
+      "uv_layers": 1,
+      "hidden_viewport": false,
+      "hidden_render": true
+    },
+    {
+      "name": "Plane.001",
+      "collection": [
+        "SOURCE_PRESERVED"
+      ],
+      "location": [
+        0.32427,
+        -8.10675,
+        0.39688
+      ],
+      "rotation": [
+        1.88725,
+        -0.71883,
+        0.12558
+      ],
+      "scale": [
+        0.36947,
+        0.27346,
+        0.07045
+      ],
+      "bounds": {
+        "min": [
+          -1.08734,
+          -0.82404,
+          -0.49028
+        ],
+        "max": [
+          1.01681,
+          0.79783,
+          0.41848
+        ],
+        "dimensions": [
+          2.10415,
+          1.62187,
+          0.90875
+        ]
+      },
+      "vertices": 1258,
+      "polygons": 1256,
+      "materials": [
+        "MAT_Propeller_MutedMetal"
+      ],
+      "uv_layers": 1,
+      "hidden_viewport": false,
+      "hidden_render": true
+    },
+    {
+      "name": "Legacy_Sail_Preserved",
+      "collection": [
+        "SOURCE_PRESERVED"
+      ],
+      "location": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        1.5708,
+        -0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "bounds": {
+        "min": [
+          -0.38876,
+          0.76316,
+          -3.31723
+        ],
+        "max": [
+          0.41879,
+          3.00709,
+          -1.34315
+        ],
+        "dimensions": [
+          0.80754,
+          2.24392,
+          1.97408
+        ]
+      },
+      "vertices": 831,
+      "polygons": 748,
+      "materials": [
+        "Material.001",
+        "Material.002"
+      ],
+      "uv_layers": 1,
+      "hidden_viewport": false,
+      "hidden_render": true
+    },
+    {
+      "name": "Cylinder",
+      "collection": [
+        "SOURCE_PRESERVED"
+      ],
+      "location": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        1.5708,
+        -0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "bounds": {
+        "min": [
+          -0.16232,
+          1.44861,
+          -2.90422
+        ],
+        "max": [
+          0.16232,
+          1.62743,
+          -2.57959
+        ],
+        "dimensions": [
+          0.32463,
+          0.17883,
+          0.32463
+        ]
+      },
+      "vertices": 128,
+      "polygons": 68,
+      "materials": [
+        "MAT_Hull_MatteCharcoal"
+      ],
+      "uv_layers": 1,
+      "hidden_viewport": false,
+      "hidden_render": true
+    },
+    {
+      "name": "Plane.003",
+      "collection": [
+        "SOURCE_PRESERVED"
+      ],
+      "location": [
+        0.47455,
+        -8.10675,
+        -0.18349
+      ],
+      "rotation": [
+        2.02586,
+        0.53125,
+        0.10955
+      ],
+      "scale": [
+        0.36947,
+        0.27346,
+        0.07045
+      ],
+      "bounds": {
+        "min": [
+          -1.08734,
+          -0.82404,
+          -0.49028
+        ],
+        "max": [
+          1.01681,
+          0.79783,
+          0.41848
+        ],
+        "dimensions": [
+          2.10415,
+          1.62187,
+          0.90875
+        ]
+      },
+      "vertices": 1258,
+      "polygons": 1256,
+      "materials": [
+        "MAT_Propeller_MutedMetal"
+      ],
+      "uv_layers": 1,
+      "hidden_viewport": false,
+      "hidden_render": true
+    },
+    {
+      "name": "Cylinder.015",
+      "collection": [
+        "SOURCE_PRESERVED"
+      ],
+      "location": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        1.5708,
+        -0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "bounds": {
+        "min": [
+          -0.0803,
+          1.00706,
+          1.41369
+        ],
+        "max": [
+          0.0803,
+          1.06577,
+          1.57429
+        ],
+        "dimensions": [
+          0.1606,
+          0.05871,
+          0.1606
+        ]
+      },
+      "vertices": 64,
+      "polygons": 34,
+      "materials": [
+        "MAT_Hull_MatteCharcoal"
+      ],
+      "uv_layers": 1,
+      "hidden_viewport": false,
+      "hidden_render": true
+    },
+    {
+      "name": "Cylinder.010",
+      "collection": [
+        "SOURCE_PRESERVED"
+      ],
+      "location": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        1.5708,
+        -0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "bounds": {
+        "min": [
+          0.31617,
+          1.38462,
+          -2.72536
+        ],
+        "max": [
+          1.19093,
+          1.49215,
+          -1.95036
+        ],
+        "dimensions": [
+          0.87475,
+          0.10753,
+          0.775
+        ]
+      },
+      "vertices": 64,
+      "polygons": 34,
+      "materials": [
+        "MAT_Hull_MatteCharcoal"
+      ],
+      "uv_layers": 1,
+      "hidden_viewport": false,
+      "hidden_render": true
+    },
+    {
+      "name": "Cylinder.004",
+      "collection": [
+        "SOURCE_PRESERVED"
+      ],
+      "location": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        1.5708,
+        -0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "bounds": {
+        "min": [
+          -1.04338,
+          -1.0,
+          -6.35893
+        ],
+        "max": [
+          1.04338,
+          1.03161,
+          7.77644
+        ],
+        "dimensions": [
+          2.08675,
+          2.03161,
+          14.13537
+        ]
+      },
+      "vertices": 2516,
+      "polygons": 2486,
+      "materials": [
+        "MAT_Hull_MatteCharcoal"
+      ],
+      "uv_layers": 1,
+      "hidden_viewport": false,
+      "hidden_render": true
+    },
+    {
+      "name": "Cylinder.016",
+      "collection": [
+        "SOURCE_PRESERVED"
+      ],
+      "location": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        1.5708,
+        -0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "bounds": {
+        "min": [
+          -0.0803,
+          1.00706,
+          4.08152
+        ],
+        "max": [
+          0.0803,
+          1.06577,
+          4.24212
+        ],
+        "dimensions": [
+          0.1606,
+          0.05871,
+          0.1606
+        ]
+      },
+      "vertices": 64,
+      "polygons": 34,
+      "materials": [
+        "MAT_Hull_MatteCharcoal"
+      ],
+      "uv_layers": 1,
+      "hidden_viewport": false,
+      "hidden_render": true
+    },
+    {
+      "name": "Cylinder.012",
+      "collection": [
+        "SOURCE_PRESERVED"
+      ],
+      "location": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        1.5708,
+        -0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "bounds": {
+        "min": [
+          -0.43971,
+          0.89113,
+          -0.82123
+        ],
+        "max": [
+          -0.0766,
+          1.32439,
+          0.4052
+        ],
+        "dimensions": [
+          0.36311,
+          0.43325,
+          1.22644
+        ]
+      },
+      "vertices": 924,
+      "polygons": 890,
+      "materials": [
+        "MAT_Hull_MatteCharcoal"
+      ],
+      "uv_layers": 1,
+      "hidden_viewport": false,
+      "hidden_render": true
+    },
+    {
+      "name": "Cylinder.002",
+      "collection": [
+        "SOURCE_PRESERVED"
+      ],
+      "location": [
+        0.0,
+        0.0,
+        4.00806
+      ],
+      "rotation": [
+        -0.0,
+        0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        0.15351
+      ],
+      "bounds": {
+        "min": [
+          -0.16389,
+          2.51251,
+          -15.89476
+        ],
+        "max": [
+          0.16291,
+          2.90343,
+          -14.70474
+        ],
+        "dimensions": [
+          0.3268,
+          0.39092,
+          1.19002
+        ]
+      },
+      "vertices": 4009,
+      "polygons": 3843,
+      "materials": [
+        "MAT_Hull_MatteCharcoal"
+      ],
+      "uv_layers": 1,
+      "hidden_viewport": false,
+      "hidden_render": true
+    },
+    {
+      "name": "Cylinder.006",
+      "collection": [
+        "SOURCE_PRESERVED"
+      ],
+      "location": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        1.5708,
+        -0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "bounds": {
+        "min": [
+          0.93373,
+          -0.06738,
+          -3.60005
+        ],
+        "max": [
+          1.80848,
+          0.04015,
+          -2.82505
+        ],
+        "dimensions": [
+          0.87475,
+          0.10753,
+          0.775
+        ]
+      },
+      "vertices": 64,
+      "polygons": 34,
+      "materials": [
+        "MAT_Hull_MatteCharcoal"
+      ],
+      "uv_layers": 1,
+      "hidden_viewport": false,
+      "hidden_render": true
+    },
+    {
+      "name": "Cylinder.017",
+      "collection": [
+        "SOURCE_PRESERVED"
+      ],
+      "location": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        1.5708,
+        -0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "bounds": {
+        "min": [
+          0.40223,
+          -0.06738,
+          6.22322
+        ],
+        "max": [
+          1.57698,
+          0.04015,
+          6.99822
+        ],
+        "dimensions": [
+          1.17475,
+          0.10753,
+          0.775
+        ]
+      },
+      "vertices": 64,
+      "polygons": 34,
+      "materials": [
+        "MAT_Hull_MatteCharcoal"
+      ],
+      "uv_layers": 1,
+      "hidden_viewport": false,
+      "hidden_render": true
+    },
+    {
+      "name": "Cylinder.007",
+      "collection": [
+        "SOURCE_PRESERVED"
+      ],
+      "location": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        1.5708,
+        -0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "bounds": {
+        "min": [
+          -1.80392,
+          -0.06738,
+          -3.60005
+        ],
+        "max": [
+          -0.92916,
+          0.04015,
+          -2.82505
+        ],
+        "dimensions": [
+          0.87475,
+          0.10753,
+          0.775
+        ]
+      },
+      "vertices": 64,
+      "polygons": 34,
+      "materials": [
+        "MAT_Hull_MatteCharcoal"
+      ],
+      "uv_layers": 1,
+      "hidden_viewport": false,
+      "hidden_render": true
+    },
+    {
+      "name": "Prototype_Sail_Fairing",
+      "collection": [
+        "SOURCE_PRESERVED"
+      ],
+      "location": [
+        0.0,
+        2.3,
+        1.05
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "bounds": {
+        "min": [
+          -0.76,
+          -1.41,
+          -0.23
+        ],
+        "max": [
+          0.76,
+          1.41,
+          0.23
+        ],
+        "dimensions": [
+          1.52,
+          2.82,
+          0.46
+        ]
+      },
+      "vertices": 1986,
+      "polygons": 2048,
+      "materials": [
+        "MAT_Sail_DeepCharcoal"
+      ],
+      "uv_layers": 1,
+      "hidden_viewport": false,
+      "hidden_render": true
+    },
+    {
+      "name": "Prototype_Sail",
+      "collection": [
+        "SOURCE_PRESERVED"
+      ],
+      "location": [
+        0.0,
+        2.3,
+        1.8
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "bounds": {
+        "min": [
+          -0.64103,
+          -1.13309,
+          -0.68
+        ],
+        "max": [
+          0.64103,
+          1.13309,
+          0.68
+        ],
+        "dimensions": [
+          1.28207,
+          2.26618,
+          1.36
+        ]
+      },
+      "vertices": 728,
+      "polygons": 726,
+      "materials": [
+        "MAT_Sail_DeepCharcoal"
+      ],
+      "uv_layers": 0,
+      "hidden_viewport": false,
+      "hidden_render": true
+    },
+    {
+      "name": "Mast_Visual_Center",
+      "collection": [
+        "SOURCE_PRESERVED"
+      ],
+      "location": [
+        0.0,
+        2.3,
+        3.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "bounds": {
+        "min": [
+          -0.055,
+          -0.055,
+          -0.52
+        ],
+        "max": [
+          0.055,
+          0.055,
+          0.52
+        ],
+        "dimensions": [
+          0.11,
+          0.11,
+          1.04
+        ]
+      },
+      "vertices": 64,
+      "polygons": 34,
+      "materials": [
+        "MAT_Masts_MutedMetal"
+      ],
+      "uv_layers": 1,
+      "hidden_viewport": false,
+      "hidden_render": true
+    },
+    {
+      "name": "Mast_Visual_Antenna",
+      "collection": [
+        "SOURCE_PRESERVED"
+      ],
+      "location": [
+        0.24,
+        2.12,
+        3.1
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "bounds": {
+        "min": [
+          -0.034,
+          -0.034,
+          -0.63
+        ],
+        "max": [
+          0.034,
+          0.034,
+          0.63
+        ],
+        "dimensions": [
+          0.068,
+          0.068,
+          1.26
+        ]
+      },
+      "vertices": 64,
+      "polygons": 34,
+      "materials": [
+        "MAT_Masts_MutedMetal"
+      ],
+      "uv_layers": 1,
+      "hidden_viewport": false,
+      "hidden_render": true
+    },
+    {
+      "name": "Mast_Visual_Snorkel",
+      "collection": [
+        "SOURCE_PRESERVED"
+      ],
+      "location": [
+        -0.24,
+        2.42,
+        2.91
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "bounds": {
+        "min": [
+          -0.065,
+          -0.065,
+          -0.41
+        ],
+        "max": [
+          0.065,
+          0.065,
+          0.41
+        ],
+        "dimensions": [
+          0.13,
+          0.13,
+          0.82
+        ]
+      },
+      "vertices": 64,
+      "polygons": 34,
+      "materials": [
+        "MAT_Masts_MutedMetal"
+      ],
+      "uv_layers": 1,
+      "hidden_viewport": false,
+      "hidden_render": true
+    },
+    {
+      "name": "Mast_Visual_Periscopic_Cap",
+      "collection": [
+        "SOURCE_PRESERVED"
+      ],
+      "location": [
+        0.0,
+        2.43,
+        3.49
+      ],
+      "rotation": [
+        1.5708,
+        0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "bounds": {
+        "min": [
+          -0.052,
+          -0.052,
+          -0.14
+        ],
+        "max": [
+          0.052,
+          0.052,
+          0.14
+        ],
+        "dimensions": [
+          0.104,
+          0.104,
+          0.28
+        ]
+      },
+      "vertices": 64,
+      "polygons": 34,
+      "materials": [
+        "MAT_Masts_MutedMetal"
+      ],
+      "uv_layers": 1,
+      "hidden_viewport": false,
+      "hidden_render": true
+    },
+    {
+      "name": "SM_Hull_Main",
+      "collection": [
+        "IMPROVED_EXTERIOR"
+      ],
+      "location": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "bounds": {
+        "min": [
+          -1.27,
+          -8.28,
+          -1.2011
+        ],
+        "max": [
+          1.27,
+          8.38,
+          1.1611
+        ],
+        "dimensions": [
+          2.54,
+          16.66,
+          2.3622
+        ]
+      },
+      "vertices": 4352,
+      "polygons": 4290,
+      "materials": [
+        "MAT_Hull_NavalCharcoal"
+      ],
+      "uv_layers": 1,
+      "hidden_viewport": false,
+      "hidden_render": false
+    },
+    {
+      "name": "SM_Sail_Fairing",
+      "collection": [
+        "IMPROVED_EXTERIOR"
+      ],
+      "location": [
+        0.0,
+        1.25,
+        1.08
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "bounds": {
+        "min": [
+          -0.76,
+          -0.575,
+          0.82
+        ],
+        "max": [
+          0.76,
+          3.075,
+          1.34
+        ],
+        "dimensions": [
+          1.52,
+          3.65,
+          0.52
+        ]
+      },
+      "vertices": 1106,
+      "polygons": 1152,
+      "materials": [
+        "MAT_Sail_NavalCharcoal"
+      ],
+      "uv_layers": 1,
+      "hidden_viewport": false,
+      "hidden_render": false
+    },
+    {
+      "name": "SM_Sail",
+      "collection": [
+        "IMPROVED_EXTERIOR"
+      ],
+      "location": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "bounds": {
+        "min": [
+          -0.62931,
+          -0.30726,
+          1.06
+        ],
+        "max": [
+          0.62931,
+          2.80726,
+          2.48
+        ],
+        "dimensions": [
+          1.25863,
+          3.11453,
+          1.42
+        ]
+      },
+      "vertices": 488,
+      "polygons": 486,
+      "materials": [
+        "MAT_Sail_NavalCharcoal"
+      ],
+      "uv_layers": 1,
+      "hidden_viewport": false,
+      "hidden_render": false
+    },
+    {
+      "name": "SM_SailPlane_Starboard",
+      "collection": [
+        "IMPROVED_EXTERIOR"
+      ],
+      "location": [
+        0.0,
+        0.0,
+        1.75
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "bounds": {
+        "min": [
+          0.42497,
+          0.85301,
+          1.7025
+        ],
+        "max": [
+          1.47489,
+          1.62333,
+          1.7975
+        ],
+        "dimensions": [
+          1.04992,
+          0.77032,
+          0.095
+        ]
+      },
+      "vertices": 96,
+      "polygons": 98,
+      "materials": [
+        "MAT_Hull_NavalCharcoal"
+      ],
+      "uv_layers": 1,
+      "hidden_viewport": false,
+      "hidden_render": false
+    },
+    {
+      "name": "SM_SailPlane_Port",
+      "collection": [
+        "IMPROVED_EXTERIOR"
+      ],
+      "location": [
+        0.0,
+        0.0,
+        1.75
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "bounds": {
+        "min": [
+          -1.47489,
+          0.85301,
+          1.7025
+        ],
+        "max": [
+          -0.42497,
+          1.62333,
+          1.7975
+        ],
+        "dimensions": [
+          1.04992,
+          0.77032,
+          0.095
+        ]
+      },
+      "vertices": 96,
+      "polygons": 98,
+      "materials": [
+        "MAT_Hull_NavalCharcoal"
+      ],
+      "uv_layers": 1,
+      "hidden_viewport": false,
+      "hidden_render": false
+    },
+    {
+      "name": "SM_BowPlane_Starboard",
+      "collection": [
+        "IMPROVED_EXTERIOR"
+      ],
+      "location": [
+        0.0,
+        0.0,
+        0.02
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "bounds": {
+        "min": [
+          0.71987,
+          4.55404,
+          -0.0275
+        ],
+        "max": [
+          1.71537,
+          5.56093,
+          0.0675
+        ],
+        "dimensions": [
+          0.9955,
+          1.00689,
+          0.095
+        ]
+      },
+      "vertices": 96,
+      "polygons": 98,
+      "materials": [
+        "MAT_Hull_NavalCharcoal"
+      ],
+      "uv_layers": 1,
+      "hidden_viewport": false,
+      "hidden_render": false
+    },
+    {
+      "name": "SM_BowPlane_Port",
+      "collection": [
+        "IMPROVED_EXTERIOR"
+      ],
+      "location": [
+        0.0,
+        0.0,
+        0.02
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "bounds": {
+        "min": [
+          -1.71537,
+          4.55404,
+          -0.0275
+        ],
+        "max": [
+          -0.71987,
+          5.56093,
+          0.0675
+        ],
+        "dimensions": [
+          0.9955,
+          1.00689,
+          0.095
+        ]
+      },
+      "vertices": 96,
+      "polygons": 98,
+      "materials": [
+        "MAT_Hull_NavalCharcoal"
+      ],
+      "uv_layers": 1,
+      "hidden_viewport": false,
+      "hidden_render": false
+    },
+    {
+      "name": "SM_SternPlane_Starboard",
+      "collection": [
+        "IMPROVED_EXTERIOR"
+      ],
+      "location": [
+        0.0,
+        0.0,
+        -0.03
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "bounds": {
+        "min": [
+          0.60904,
+          -7.22643,
+          -0.0775
+        ],
+        "max": [
+          2.11518,
+          -6.1352,
+          0.0175
+        ],
+        "dimensions": [
+          1.50614,
+          1.09123,
+          0.095
+        ]
+      },
+      "vertices": 96,
+      "polygons": 98,
+      "materials": [
+        "MAT_Hull_NavalCharcoal"
+      ],
+      "uv_layers": 1,
+      "hidden_viewport": false,
+      "hidden_render": false
+    },
+    {
+      "name": "SM_SternPlane_Port",
+      "collection": [
+        "IMPROVED_EXTERIOR"
+      ],
+      "location": [
+        0.0,
+        0.0,
+        -0.03
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "bounds": {
+        "min": [
+          -2.11518,
+          -7.22643,
+          -0.0775
+        ],
+        "max": [
+          -0.60904,
+          -6.1352,
+          0.0175
+        ],
+        "dimensions": [
+          1.50614,
+          1.09123,
+          0.095
+        ]
+      },
+      "vertices": 96,
+      "polygons": 98,
+      "materials": [
+        "MAT_Hull_NavalCharcoal"
+      ],
+      "uv_layers": 1,
+      "hidden_viewport": false,
+      "hidden_render": false
+    },
+    {
+      "name": "SM_Rudder_Upper",
+      "collection": [
+        "IMPROVED_EXTERIOR"
+      ],
+      "location": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "bounds": {
+        "min": [
+          -0.06,
+          -7.34517,
+          0.48842
+        ],
+        "max": [
+          0.06,
+          -6.31011,
+          1.95
+        ],
+        "dimensions": [
+          0.12,
+          1.03506,
+          1.46158
+        ]
+      },
+      "vertices": 96,
+      "polygons": 98,
+      "materials": [
+        "MAT_Hull_NavalCharcoal"
+      ],
+      "uv_layers": 1,
+      "hidden_viewport": false,
+      "hidden_render": false
+    },
+    {
+      "name": "SM_Rudder_Lower",
+      "collection": [
+        "IMPROVED_EXTERIOR"
+      ],
+      "location": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "bounds": {
+        "min": [
+          -0.06,
+          -7.34517,
+          -1.95
+        ],
+        "max": [
+          0.06,
+          -6.31011,
+          -0.48842
+        ],
+        "dimensions": [
+          0.12,
+          1.03506,
+          1.46158
+        ]
+      },
+      "vertices": 96,
+      "polygons": 98,
+      "materials": [
+        "MAT_Hull_NavalCharcoal"
+      ],
+      "uv_layers": 1,
+      "hidden_viewport": false,
+      "hidden_render": false
+    },
+    {
+      "name": "SM_Propeller_Shaft",
+      "collection": [
+        "IMPROVED_EXTERIOR"
+      ],
+      "location": [
+        0.0,
+        -8.33,
+        -0.02
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "bounds": {
+        "min": [
+          -0.16,
+          -8.79,
+          -0.18
+        ],
+        "max": [
+          0.16,
+          -7.87,
+          0.14
+        ],
+        "dimensions": [
+          0.32,
+          0.92,
+          0.32
+        ]
+      },
+      "vertices": 80,
+      "polygons": 42,
+      "materials": [
+        "MAT_Masts_DarkMetal"
+      ],
+      "uv_layers": 1,
+      "hidden_viewport": false,
+      "hidden_render": false
+    },
+    {
+      "name": "SM_Propeller_Hub",
+      "collection": [
+        "IMPROVED_EXTERIOR"
+      ],
+      "location": [
+        0.0,
+        -8.78,
+        -0.02
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "bounds": {
+        "min": [
+          -0.26,
+          -9.04,
+          -0.28
+        ],
+        "max": [
+          0.26,
+          -8.52,
+          0.24
+        ],
+        "dimensions": [
+          0.52,
+          0.52,
+          0.52
+        ]
+      },
+      "vertices": 482,
+      "polygons": 512,
+      "materials": [
+        "MAT_Propeller_Bronze"
+      ],
+      "uv_layers": 1,
+      "hidden_viewport": false,
+      "hidden_render": false
+    },
+    {
+      "name": "SM_Propeller_Cap",
+      "collection": [
+        "IMPROVED_EXTERIOR"
+      ],
+      "location": [
+        0.0,
+        -9.02,
+        -0.02
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "bounds": {
+        "min": [
+          -0.17,
+          -9.25,
+          -0.19
+        ],
+        "max": [
+          0.17,
+          -8.79,
+          0.15
+        ],
+        "dimensions": [
+          0.34,
+          0.46,
+          0.34
+        ]
+      },
+      "vertices": 482,
+      "polygons": 512,
+      "materials": [
+        "MAT_Propeller_Bronze"
+      ],
+      "uv_layers": 1,
+      "hidden_viewport": false,
+      "hidden_render": false
+    },
+    {
+      "name": "SM_Propeller_Blade_01",
+      "collection": [
+        "IMPROVED_EXTERIOR"
+      ],
+      "location": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "bounds": {
+        "min": [
+          -0.17489,
+          -8.81526,
+          0.25348
+        ],
+        "max": [
+          0.24316,
+          -8.68623,
+          1.06459
+        ],
+        "dimensions": [
+          0.41805,
+          0.12903,
+          0.81111
+        ]
+      },
+      "vertices": 144,
+      "polygons": 146,
+      "materials": [
+        "MAT_Propeller_Bronze"
+      ],
+      "uv_layers": 1,
+      "hidden_viewport": false,
+      "hidden_render": false
+    },
+    {
+      "name": "SM_Propeller_Blade_02",
+      "collection": [
+        "IMPROVED_EXTERIOR"
+      ],
+      "location": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "bounds": {
+        "min": [
+          0.19433,
+          -8.81526,
+          0.04179
+        ],
+        "max": [
+          0.91314,
+          -8.68623,
+          0.56148
+        ],
+        "dimensions": [
+          0.71881,
+          0.12903,
+          0.5197
+        ]
+      },
+      "vertices": 144,
+      "polygons": 146,
+      "materials": [
+        "MAT_Propeller_Bronze"
+      ],
+      "uv_layers": 1,
+      "hidden_viewport": false,
+      "hidden_render": false
+    },
+    {
+      "name": "SM_Propeller_Blade_03",
+      "collection": [
+        "IMPROVED_EXTERIOR"
+      ],
+      "location": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "bounds": {
+        "min": [
+          0.17902,
+          -8.81526,
+          -0.5874
+        ],
+        "max": [
+          0.93581,
+          -8.68623,
+          -0.05788
+        ],
+        "dimensions": [
+          0.75679,
+          0.12903,
+          0.52952
+        ]
+      },
+      "vertices": 144,
+      "polygons": 146,
+      "materials": [
+        "MAT_Propeller_Bronze"
+      ],
+      "uv_layers": 1,
+      "hidden_viewport": false,
+      "hidden_render": false
+    },
+    {
+      "name": "SM_Propeller_Blade_04",
+      "collection": [
+        "IMPROVED_EXTERIOR"
+      ],
+      "location": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "bounds": {
+        "min": [
+          -0.24316,
+          -8.81526,
+          -1.06459
+        ],
+        "max": [
+          0.17489,
+          -8.68623,
+          -0.25348
+        ],
+        "dimensions": [
+          0.41805,
+          0.12903,
+          0.81111
+        ]
+      },
+      "vertices": 144,
+      "polygons": 146,
+      "materials": [
+        "MAT_Propeller_Bronze"
+      ],
+      "uv_layers": 1,
+      "hidden_viewport": false,
+      "hidden_render": false
+    },
+    {
+      "name": "SM_Propeller_Blade_05",
+      "collection": [
+        "IMPROVED_EXTERIOR"
+      ],
+      "location": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "bounds": {
+        "min": [
+          -0.91314,
+          -8.81526,
+          -0.56148
+        ],
+        "max": [
+          -0.19433,
+          -8.68623,
+          -0.04179
+        ],
+        "dimensions": [
+          0.71881,
+          0.12903,
+          0.5197
+        ]
+      },
+      "vertices": 144,
+      "polygons": 146,
+      "materials": [
+        "MAT_Propeller_Bronze"
+      ],
+      "uv_layers": 1,
+      "hidden_viewport": false,
+      "hidden_render": false
+    },
+    {
+      "name": "SM_Propeller_Blade_06",
+      "collection": [
+        "IMPROVED_EXTERIOR"
+      ],
+      "location": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "bounds": {
+        "min": [
+          -0.93581,
+          -8.81526,
+          0.05788
+        ],
+        "max": [
+          -0.17902,
+          -8.68623,
+          0.5874
+        ],
+        "dimensions": [
+          0.75679,
+          0.12903,
+          0.52952
+        ]
+      },
+      "vertices": 144,
+      "polygons": 146,
+      "materials": [
+        "MAT_Propeller_Bronze"
+      ],
+      "uv_layers": 1,
+      "hidden_viewport": false,
+      "hidden_render": false
+    },
+    {
+      "name": "SM_Mast_Periscopic",
+      "collection": [
+        "IMPROVED_EXTERIOR"
+      ],
+      "location": [
+        -0.18,
+        1.25,
+        3.12
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "bounds": {
+        "min": [
+          -0.235,
+          1.195,
+          2.48
+        ],
+        "max": [
+          -0.125,
+          1.305,
+          3.76
+        ],
+        "dimensions": [
+          0.11,
+          0.11,
+          1.28
+        ]
+      },
+      "vertices": 64,
+      "polygons": 34,
+      "materials": [
+        "MAT_Masts_DarkMetal"
+      ],
+      "uv_layers": 1,
+      "hidden_viewport": false,
+      "hidden_render": false
+    },
+    {
+      "name": "SM_Mast_Antenna_A",
+      "collection": [
+        "IMPROVED_EXTERIOR"
+      ],
+      "location": [
+        0.14,
+        1.38,
+        3.24
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "bounds": {
+        "min": [
+          0.102,
+          1.342,
+          2.5
+        ],
+        "max": [
+          0.178,
+          1.418,
+          3.98
+        ],
+        "dimensions": [
+          0.076,
+          0.076,
+          1.48
+        ]
+      },
+      "vertices": 64,
+      "polygons": 34,
+      "materials": [
+        "MAT_Masts_DarkMetal"
+      ],
+      "uv_layers": 1,
+      "hidden_viewport": false,
+      "hidden_render": false
+    },
+    {
+      "name": "SM_Mast_Antenna_B",
+      "collection": [
+        "IMPROVED_EXTERIOR"
+      ],
+      "location": [
+        0.32,
+        1.05,
+        3.05
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "bounds": {
+        "min": [
+          0.288,
+          1.018,
+          2.5
+        ],
+        "max": [
+          0.352,
+          1.082,
+          3.6
+        ],
+        "dimensions": [
+          0.064,
+          0.064,
+          1.1
+        ]
+      },
+      "vertices": 64,
+      "polygons": 34,
+      "materials": [
+        "MAT_Masts_DarkMetal"
+      ],
+      "uv_layers": 1,
+      "hidden_viewport": false,
+      "hidden_render": false
+    },
+    {
+      "name": "SM_Mast_Snorkel",
+      "collection": [
+        "IMPROVED_EXTERIOR"
+      ],
+      "location": [
+        -0.35,
+        1.02,
+        3.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "bounds": {
+        "min": [
+          -0.42,
+          0.95,
+          2.52
+        ],
+        "max": [
+          -0.28,
+          1.09,
+          3.48
+        ],
+        "dimensions": [
+          0.14,
+          0.14,
+          0.96
+        ]
+      },
+      "vertices": 64,
+      "polygons": 34,
+      "materials": [
+        "MAT_Masts_DarkMetal"
+      ],
+      "uv_layers": 1,
+      "hidden_viewport": false,
+      "hidden_render": false
+    },
+    {
+      "name": "SM_Mast_Periscopic_Head",
+      "collection": [
+        "IMPROVED_EXTERIOR"
+      ],
+      "location": [
+        -0.18,
+        1.4,
+        3.72
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "bounds": {
+        "min": [
+          -0.234,
+          1.25,
+          3.666
+        ],
+        "max": [
+          -0.126,
+          1.55,
+          3.774
+        ],
+        "dimensions": [
+          0.108,
+          0.3,
+          0.108
+        ]
+      },
+      "vertices": 64,
+      "polygons": 34,
+      "materials": [
+        "MAT_Masts_DarkMetal"
+      ],
+      "uv_layers": 1,
+      "hidden_viewport": false,
+      "hidden_render": false
+    },
+    {
+      "name": "DTL_Hull_Ring_01",
+      "collection": [
+        "IMPROVED_EXTERIOR"
+      ],
+      "location": [
+        0.0,
+        -5.75,
+        -0.02
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "bounds": {
+        "min": [
+          -1.08141,
+          -5.75866,
+          -1.10141
+        ],
+        "max": [
+          1.08141,
+          -5.74134,
+          1.06141
+        ],
+        "dimensions": [
+          2.16281,
+          0.01732,
+          2.16281
+        ]
+      },
+      "vertices": 384,
+      "polygons": 384,
+      "materials": [
+        "MAT_Panel_Seam"
+      ],
+      "uv_layers": 1,
+      "hidden_viewport": false,
+      "hidden_render": false
+    },
+    {
+      "name": "DTL_Hull_Ring_02",
+      "collection": [
+        "IMPROVED_EXTERIOR"
+      ],
+      "location": [
+        0.0,
+        -4.15,
+        -0.02
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "bounds": {
+        "min": [
+          -1.18703,
+          -4.15866,
+          -1.20703
+        ],
+        "max": [
+          1.18703,
+          -4.14134,
+          1.16703
+        ],
+        "dimensions": [
+          2.37406,
+          0.01732,
+          2.37406
+        ]
+      },
+      "vertices": 384,
+      "polygons": 384,
+      "materials": [
+        "MAT_Panel_Seam"
+      ],
+      "uv_layers": 1,
+      "hidden_viewport": false,
+      "hidden_render": false
+    },
+    {
+      "name": "DTL_Hull_Ring_03",
+      "collection": [
+        "IMPROVED_EXTERIOR"
+      ],
+      "location": [
+        0.0,
+        -2.35,
+        -0.02
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "bounds": {
+        "min": [
+          -1.21656,
+          -2.35866,
+          -1.23656
+        ],
+        "max": [
+          1.21656,
+          -2.34134,
+          1.19656
+        ],
+        "dimensions": [
+          2.43312,
+          0.01732,
+          2.43312
+        ]
+      },
+      "vertices": 384,
+      "polygons": 384,
+      "materials": [
+        "MAT_Panel_Seam"
+      ],
+      "uv_layers": 1,
+      "hidden_viewport": false,
+      "hidden_render": false
+    },
+    {
+      "name": "DTL_Hull_Ring_04",
+      "collection": [
+        "IMPROVED_EXTERIOR"
+      ],
+      "location": [
+        0.0,
+        -0.45,
+        -0.02
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "bounds": {
+        "min": [
+          -1.23555,
+          -0.45866,
+          -1.25555
+        ],
+        "max": [
+          1.23555,
+          -0.44134,
+          1.21555
+        ],
+        "dimensions": [
+          2.4711,
+          0.01732,
+          2.4711
+        ]
+      },
+      "vertices": 384,
+      "polygons": 384,
+      "materials": [
+        "MAT_Panel_Seam"
+      ],
+      "uv_layers": 1,
+      "hidden_viewport": false,
+      "hidden_render": false
+    },
+    {
+      "name": "DTL_Hull_Ring_05",
+      "collection": [
+        "IMPROVED_EXTERIOR"
+      ],
+      "location": [
+        0.0,
+        1.6,
+        -0.02
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "bounds": {
+        "min": [
+          -1.23555,
+          1.59134,
+          -1.25555
+        ],
+        "max": [
+          1.23555,
+          1.60866,
+          1.21555
+        ],
+        "dimensions": [
+          2.4711,
+          0.01732,
+          2.4711
+        ]
+      },
+      "vertices": 384,
+      "polygons": 384,
+      "materials": [
+        "MAT_Panel_Seam"
+      ],
+      "uv_layers": 1,
+      "hidden_viewport": false,
+      "hidden_render": false
+    },
+    {
+      "name": "DTL_Hull_Ring_06",
+      "collection": [
+        "IMPROVED_EXTERIOR"
+      ],
+      "location": [
+        0.0,
+        3.55,
+        -0.02
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "bounds": {
+        "min": [
+          -1.21656,
+          3.54134,
+          -1.23656
+        ],
+        "max": [
+          1.21656,
+          3.55866,
+          1.19656
+        ],
+        "dimensions": [
+          2.43312,
+          0.01732,
+          2.43312
+        ]
+      },
+      "vertices": 384,
+      "polygons": 384,
+      "materials": [
+        "MAT_Panel_Seam"
+      ],
+      "uv_layers": 1,
+      "hidden_viewport": false,
+      "hidden_render": false
+    },
+    {
+      "name": "DTL_Hull_Ring_07",
+      "collection": [
+        "IMPROVED_EXTERIOR"
+      ],
+      "location": [
+        0.0,
+        5.25,
+        -0.02
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "bounds": {
+        "min": [
+          -1.15761,
+          5.24134,
+          -1.17761
+        ],
+        "max": [
+          1.15761,
+          5.25866,
+          1.13761
+        ],
+        "dimensions": [
+          2.31521,
+          0.01732,
+          2.31521
+        ]
+      },
+      "vertices": 384,
+      "polygons": 384,
+      "materials": [
+        "MAT_Panel_Seam"
+      ],
+      "uv_layers": 1,
+      "hidden_viewport": false,
+      "hidden_render": false
+    },
+    {
+      "name": "DTL_Hull_Ring_08",
+      "collection": [
+        "IMPROVED_EXTERIOR"
+      ],
+      "location": [
+        0.0,
+        6.45,
+        -0.02
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "bounds": {
+        "min": [
+          -1.01513,
+          6.44134,
+          -1.03513
+        ],
+        "max": [
+          1.01513,
+          6.45866,
+          0.99513
+        ],
+        "dimensions": [
+          2.03025,
+          0.01732,
+          2.03025
+        ]
+      },
+      "vertices": 384,
+      "polygons": 384,
+      "materials": [
+        "MAT_Panel_Seam"
+      ],
+      "uv_layers": 1,
+      "hidden_viewport": false,
+      "hidden_render": false
+    },
+    {
+      "name": "DTL_Deck_Hatch_01",
+      "collection": [
+        "IMPROVED_EXTERIOR"
+      ],
+      "location": [
+        0.0,
+        -4.65,
+        1.0967
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "bounds": {
+        "min": [
+          -0.18,
+          -4.83,
+          1.0792
+        ],
+        "max": [
+          0.18,
+          -4.47,
+          1.1142
+        ],
+        "dimensions": [
+          0.36,
+          0.36,
+          0.035
+        ]
+      },
+      "vertices": 64,
+      "polygons": 34,
+      "materials": [
+        "MAT_Hull_Detail"
+      ],
+      "uv_layers": 1,
+      "hidden_viewport": false,
+      "hidden_render": false
+    },
+    {
+      "name": "DTL_Deck_Hatch_02",
+      "collection": [
+        "IMPROVED_EXTERIOR"
+      ],
+      "location": [
+        0.0,
+        -2.85,
+        1.14408
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "bounds": {
+        "min": [
+          -0.18,
+          -3.03,
+          1.12658
+        ],
+        "max": [
+          0.18,
+          -2.67,
+          1.16158
+        ],
+        "dimensions": [
+          0.36,
+          0.36,
+          0.035
+        ]
+      },
+      "vertices": 64,
+      "polygons": 34,
+      "materials": [
+        "MAT_Hull_Detail"
+      ],
+      "uv_layers": 1,
+      "hidden_viewport": false,
+      "hidden_render": false
+    },
+    {
+      "name": "DTL_Deck_Hatch_03",
+      "collection": [
+        "IMPROVED_EXTERIOR"
+      ],
+      "location": [
+        0.0,
+        -1.05,
+        1.16265
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "bounds": {
+        "min": [
+          -0.18,
+          -1.23,
+          1.14515
+        ],
+        "max": [
+          0.18,
+          -0.87,
+          1.18015
+        ],
+        "dimensions": [
+          0.36,
+          0.36,
+          0.035
+        ]
+      },
+      "vertices": 64,
+      "polygons": 34,
+      "materials": [
+        "MAT_Hull_Detail"
+      ],
+      "uv_layers": 1,
+      "hidden_viewport": false,
+      "hidden_render": false
+    },
+    {
+      "name": "DTL_Deck_Hatch_04",
+      "collection": [
+        "IMPROVED_EXTERIOR"
+      ],
+      "location": [
+        0.0,
+        3.65,
+        1.14753
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "bounds": {
+        "min": [
+          -0.22,
+          3.43,
+          1.13003
+        ],
+        "max": [
+          0.22,
+          3.87,
+          1.16503
+        ],
+        "dimensions": [
+          0.44,
+          0.44,
+          0.035
+        ]
+      },
+      "vertices": 64,
+      "polygons": 34,
+      "materials": [
+        "MAT_Hull_Detail"
+      ],
+      "uv_layers": 1,
+      "hidden_viewport": false,
+      "hidden_render": false
+    },
+    {
+      "name": "DTL_Deck_Hatch_05",
+      "collection": [
+        "IMPROVED_EXTERIOR"
+      ],
+      "location": [
+        0.0,
+        5.6,
+        1.0554
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "bounds": {
+        "min": [
+          -0.18,
+          5.42,
+          1.0379
+        ],
+        "max": [
+          0.18,
+          5.78,
+          1.0729
+        ],
+        "dimensions": [
+          0.36,
+          0.36,
+          0.035
+        ]
+      },
+      "vertices": 64,
+      "polygons": 34,
+      "materials": [
+        "MAT_Hull_Detail"
+      ],
+      "uv_layers": 1,
+      "hidden_viewport": false,
+      "hidden_render": false
+    },
+    {
+      "name": "DTL_Side_Recess_Port",
+      "collection": [
+        "IMPROVED_EXTERIOR"
+      ],
+      "location": [
+        -1.195,
+        -0.15,
+        -0.18
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "bounds": {
+        "min": [
+          -1.2125,
+          -4.05,
+          -0.2225
+        ],
+        "max": [
+          -1.1775,
+          3.75,
+          -0.1375
+        ],
+        "dimensions": [
+          0.035,
+          7.8,
+          0.085
+        ]
+      },
+      "vertices": 96,
+      "polygons": 98,
+      "materials": [
+        "MAT_Panel_Seam"
+      ],
+      "uv_layers": 1,
+      "hidden_viewport": false,
+      "hidden_render": false
+    },
+    {
+      "name": "DTL_Vent_Port_01",
+      "collection": [
+        "IMPROVED_EXTERIOR"
+      ],
+      "location": [
+        -1.205,
+        -3.35,
+        0.28
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "bounds": {
+        "min": [
+          -1.2275,
+          -3.515,
+          0.205
+        ],
+        "max": [
+          -1.1825,
+          -3.185,
+          0.355
+        ],
+        "dimensions": [
+          0.045,
+          0.33,
+          0.15
+        ]
+      },
+      "vertices": 96,
+      "polygons": 98,
+      "materials": [
+        "MAT_Panel_Seam"
+      ],
+      "uv_layers": 1,
+      "hidden_viewport": false,
+      "hidden_render": false
+    },
+    {
+      "name": "DTL_Vent_Port_02",
+      "collection": [
+        "IMPROVED_EXTERIOR"
+      ],
+      "location": [
+        -1.205,
+        0.15,
+        0.28
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "bounds": {
+        "min": [
+          -1.2275,
+          -0.015,
+          0.205
+        ],
+        "max": [
+          -1.1825,
+          0.315,
+          0.355
+        ],
+        "dimensions": [
+          0.045,
+          0.33,
+          0.15
+        ]
+      },
+      "vertices": 96,
+      "polygons": 98,
+      "materials": [
+        "MAT_Panel_Seam"
+      ],
+      "uv_layers": 1,
+      "hidden_viewport": false,
+      "hidden_render": false
+    },
+    {
+      "name": "DTL_Vent_Port_03",
+      "collection": [
+        "IMPROVED_EXTERIOR"
+      ],
+      "location": [
+        -1.205,
+        3.1,
+        0.28
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "bounds": {
+        "min": [
+          -1.2275,
+          2.935,
+          0.205
+        ],
+        "max": [
+          -1.1825,
+          3.265,
+          0.355
+        ],
+        "dimensions": [
+          0.045,
+          0.33,
+          0.15
+        ]
+      },
+      "vertices": 96,
+      "polygons": 98,
+      "materials": [
+        "MAT_Panel_Seam"
+      ],
+      "uv_layers": 1,
+      "hidden_viewport": false,
+      "hidden_render": false
+    },
+    {
+      "name": "DTL_Side_Recess_Starboard",
+      "collection": [
+        "IMPROVED_EXTERIOR"
+      ],
+      "location": [
+        1.195,
+        -0.15,
+        -0.18
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "bounds": {
+        "min": [
+          1.1775,
+          -4.05,
+          -0.2225
+        ],
+        "max": [
+          1.2125,
+          3.75,
+          -0.1375
+        ],
+        "dimensions": [
+          0.035,
+          7.8,
+          0.085
+        ]
+      },
+      "vertices": 96,
+      "polygons": 98,
+      "materials": [
+        "MAT_Panel_Seam"
+      ],
+      "uv_layers": 1,
+      "hidden_viewport": false,
+      "hidden_render": false
+    },
+    {
+      "name": "DTL_Vent_Starboard_01",
+      "collection": [
+        "IMPROVED_EXTERIOR"
+      ],
+      "location": [
+        1.205,
+        -3.35,
+        0.28
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "bounds": {
+        "min": [
+          1.1825,
+          -3.515,
+          0.205
+        ],
+        "max": [
+          1.2275,
+          -3.185,
+          0.355
+        ],
+        "dimensions": [
+          0.045,
+          0.33,
+          0.15
+        ]
+      },
+      "vertices": 96,
+      "polygons": 98,
+      "materials": [
+        "MAT_Panel_Seam"
+      ],
+      "uv_layers": 1,
+      "hidden_viewport": false,
+      "hidden_render": false
+    },
+    {
+      "name": "DTL_Vent_Starboard_02",
+      "collection": [
+        "IMPROVED_EXTERIOR"
+      ],
+      "location": [
+        1.205,
+        0.15,
+        0.28
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "bounds": {
+        "min": [
+          1.1825,
+          -0.015,
+          0.205
+        ],
+        "max": [
+          1.2275,
+          0.315,
+          0.355
+        ],
+        "dimensions": [
+          0.045,
+          0.33,
+          0.15
+        ]
+      },
+      "vertices": 96,
+      "polygons": 98,
+      "materials": [
+        "MAT_Panel_Seam"
+      ],
+      "uv_layers": 1,
+      "hidden_viewport": false,
+      "hidden_render": false
+    },
+    {
+      "name": "DTL_Vent_Starboard_03",
+      "collection": [
+        "IMPROVED_EXTERIOR"
+      ],
+      "location": [
+        1.205,
+        3.1,
+        0.28
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "bounds": {
+        "min": [
+          1.1825,
+          2.935,
+          0.205
+        ],
+        "max": [
+          1.2275,
+          3.265,
+          0.355
+        ],
+        "dimensions": [
+          0.045,
+          0.33,
+          0.15
+        ]
+      },
+      "vertices": 96,
+      "polygons": 98,
+      "materials": [
+        "MAT_Panel_Seam"
+      ],
+      "uv_layers": 1,
+      "hidden_viewport": false,
+      "hidden_render": false
+    },
+    {
+      "name": "Validation_Floor",
+      "collection": [
+        "VALIDATION_RIG"
+      ],
+      "location": [
+        0.0,
+        0.0,
+        -1.24
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "bounds": {
+        "min": [
+          -30.0,
+          -30.0,
+          0.0
+        ],
+        "max": [
+          30.0,
+          30.0,
+          0.0
+        ],
+        "dimensions": [
+          60.0,
+          60.0,
+          0.0
+        ]
+      },
+      "vertices": 4,
+      "polygons": 1,
+      "materials": [
+        "MAT_Validation_Floor"
+      ],
+      "uv_layers": 1,
+      "hidden_viewport": false,
+      "hidden_render": false
+    }
+  ]
+}

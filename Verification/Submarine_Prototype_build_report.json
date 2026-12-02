@@ -1,0 +1,83 @@
+{
+  "blender_version": "5.1.2",
+  "source_blend": "C:\\Users\\menon\\Downloads\\Sub\\Submarine.blend",
+  "output_blend": "C:\\Users\\menon\\Downloads\\Sub\\Submarine_Prototype.blend",
+  "output_fbx": "C:\\Users\\menon\\Downloads\\Sub\\Submarine_Prototype.fbx",
+  "source_overwritten": false,
+  "unit_system": "METRIC",
+  "unit_scale": 1.0,
+  "preserved_mesh_count": 25,
+  "legacy_sail_preserved_hidden": "Legacy_Sail_Preserved",
+  "new_objects": [
+    "Prototype_Sail_Fairing",
+    "Prototype_Sail",
+    "Mast_Visual_Center",
+    "Mast_Visual_Antenna",
+    "Mast_Visual_Snorkel",
+    "Mast_Visual_Periscopic_Cap"
+  ],
+  "exported_mesh_objects": [
+    "Plane.002",
+    "Cylinder.020",
+    "Cube",
+    "Cylinder.018",
+    "Cylinder.013",
+    "Cylinder.001",
+    "Cylinder.008",
+    "Plane.005",
+    "Cylinder.011",
+    "Cylinder.019",
+    "Cylinder.014",
+    "Plane.004",
+    "Cylinder.009",
+    "Plane.001",
+    "Cylinder",
+    "Plane.003",
+    "Cylinder.015",
+    "Cylinder.010",
+    "Cylinder.004",
+    "Cylinder.016",
+    "Cylinder.012",
+    "Cylinder.002",
+    "Cylinder.006",
+    "Cylinder.017",
+    "Cylinder.007",
+    "Prototype_Sail_Fairing",
+    "Prototype_Sail",
+    "Mast_Visual_Center",
+    "Mast_Visual_Antenna",
+    "Mast_Visual_Snorkel",
+    "Mast_Visual_Periscopic_Cap"
+  ],
+  "materials": [
+    "MAT_Hull_MatteCharcoal",
+    "MAT_Sail_DeepCharcoal",
+    "MAT_Masts_MutedMetal",
+    "MAT_Propeller_MutedMetal"
+  ],
+  "main_hull_bounds": {
+    "min": [
+      -1.04338,
+      -7.77644,
+      -1.0
+    ],
+    "max": [
+      1.04338,
+      6.35893,
+      1.03161
+    ]
+  },
+  "new_sail_bounds": {
+    "min": [
+      -0.64103,
+      1.16691,
+      1.12
+    ],
+    "max": [
+      0.64103,
+      3.43309,
+      2.48
+    ]
+  },
+  "preview": "C:\\UE Projects\\Submarine_Prototype\\Verification\\Submarine_Prototype_preview.png"
+}

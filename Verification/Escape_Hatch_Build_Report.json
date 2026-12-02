@@ -1,0 +1,47 @@
+{
+  "blender_version": "5.1.2",
+  "source": "C:\\Users\\menon\\Downloads\\Sub\\Improved\\Submarine_Improved.blend",
+  "source_overwritten": false,
+  "output_blend": "C:\\Users\\menon\\Downloads\\Sub\\Improved\\Hatch_Final\\Submarine_With_Hatch.blend",
+  "output_fbx": "C:\\Users\\menon\\Downloads\\Sub\\Improved\\Hatch_Final\\Submarine_With_Hatch.fbx",
+  "lid_fbx": "C:\\Users\\menon\\Downloads\\Sub\\Improved\\Hatch_Final\\SM_EscapeHatch_Lid.fbx",
+  "base_fbx": "C:\\Users\\menon\\Downloads\\Sub\\Improved\\Hatch_Final\\SM_EscapeHatch_Base.fbx",
+  "hatch_center": [
+    0.0,
+    -1.65,
+    1.14
+  ],
+  "opening_diameter_m": 1.01,
+  "lid_diameter_m": 1.32,
+  "hinge_pivot": [
+    0.73,
+    -1.65,
+    1.31
+  ],
+  "opening_center_ray_hit_z": -0.095,
+  "hull_polygons_after_cut": 4339,
+  "components": [
+    "SM_EscapeHatch_Rim",
+    "SM_EscapeHatch_Lid",
+    "SM_EscapeHatch_Hinge",
+    "SM_EscapeHatch_LockingWheel",
+    "SM_EscapeHatch_LockingHandles",
+    "SM_EscapeHatch_HydraulicSupport",
+    "SM_EscapeHatch_AccessShaft",
+    "SM_EscapeHatch_Ladder"
+  ],
+  "actions": [
+    "EscapeHatch_Open",
+    "EscapeHatch_Close"
+  ],
+  "renders": {
+    "closed": "C:\\Users\\menon\\Downloads\\Sub\\Improved\\Hatch_Final\\Hatch_Closed.png",
+    "partial": "C:\\Users\\menon\\Downloads\\Sub\\Improved\\Hatch_Final\\Hatch_Partially_Open.png",
+    "open": "C:\\Users\\menon\\Downloads\\Sub\\Improved\\Hatch_Final\\Hatch_Fully_Open.png",
+    "ladder": "C:\\Users\\menon\\Downloads\\Sub\\Improved\\Hatch_Final\\Hatch_Ladder_Closeup.png",
+    "perspective": "C:\\Users\\menon\\Downloads\\Sub\\Improved\\Hatch_Final\\Submarine_With_Hatch_Perspective.png"
+  },
+  "full_export_mesh_count": 54,
+  "lid_export_mesh_count": 3,
+  "base_export_mesh_count": 5
+}

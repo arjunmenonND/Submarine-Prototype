@@ -1,0 +1,73 @@
+{
+  "blender_version": "5.1.2",
+  "fbx_path": "C:\\Users\\menon\\Downloads\\Sub\\Submarine_Prototype.fbx",
+  "mesh_count": 31,
+  "mesh_names": [
+    "Cube",
+    "Cylinder",
+    "Cylinder.001",
+    "Cylinder.002",
+    "Cylinder.004",
+    "Cylinder.006",
+    "Cylinder.007",
+    "Cylinder.008",
+    "Cylinder.009",
+    "Cylinder.010",
+    "Cylinder.011",
+    "Cylinder.012",
+    "Cylinder.013",
+    "Cylinder.014",
+    "Cylinder.015",
+    "Cylinder.016",
+    "Cylinder.017",
+    "Cylinder.018",
+    "Cylinder.019",
+    "Cylinder.020",
+    "Mast_Visual_Antenna",
+    "Mast_Visual_Center",
+    "Mast_Visual_Periscopic_Cap",
+    "Mast_Visual_Snorkel",
+    "Plane.001",
+    "Plane.002",
+    "Plane.003",
+    "Plane.004",
+    "Plane.005",
+    "Prototype_Sail",
+    "Prototype_Sail_Fairing"
+  ],
+  "materials": [
+    "MAT_Hull_MatteCharcoal",
+    "MAT_Masts_MutedMetal",
+    "MAT_Propeller_MutedMetal",
+    "MAT_Sail_DeepCharcoal"
+  ],
+  "bounds": {
+    "min": [
+      -1.80392,
+      -8.40542,
+      -1.70851
+    ],
+    "max": [
+      1.80848,
+      6.35893,
+      3.73
+    ],
+    "dimensions": [
+      3.6124,
+      14.76435,
+      5.43851
+    ]
+  },
+  "checks": {
+    "fbx_exists": true,
+    "has_main_hull": true,
+    "has_new_sail": true,
+    "has_sail_fairing": true,
+    "has_masts": true,
+    "has_fins": true,
+    "has_propeller": true,
+    "has_expected_materials": true,
+    "scale_is_plausible_meters": true
+  },
+  "all_checks_passed": true
+}

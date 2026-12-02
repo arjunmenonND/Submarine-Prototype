@@ -1,0 +1,68 @@
+{
+  "blender_version": "5.1.2",
+  "blend": {
+    "checks": {
+      "blend_exists": true,
+      "no_handrail_objects": true,
+      "protected_components_present": true,
+      "open_action_present": true,
+      "close_action_present": true,
+      "hinge_pivot_preserved": true,
+      "hydraulic_constraints_preserved": true,
+      "open_animation_angles_correct": true,
+      "lid_clears_hull_all_states": true,
+      "close_animation_angles_correct": true,
+      "real_hatch_opening_preserved": true
+    },
+    "open_states": {
+      "1": {
+        "angle_degrees": 0.0,
+        "expected_degrees": 0.0,
+        "lid_to_hull_vertical_clearance": 0.1414
+      },
+      "30": {
+        "angle_degrees": 45.0,
+        "expected_degrees": 45.0,
+        "lid_to_hull_vertical_clearance": 0.19309
+      },
+      "60": {
+        "angle_degrees": 100.0,
+        "expected_degrees": 100.0,
+        "lid_to_hull_vertical_clearance": 0.19396
+      }
+    },
+    "close_angles": {
+      "1": 100.0,
+      "30": 45.0,
+      "60": 0.0
+    },
+    "opening_center_hit_z": -0.095,
+    "mesh_count_in_blend_including_hidden_backups": 99
+  },
+  "fbx": {
+    "checks": {
+      "fbx_exists": true,
+      "no_handrails_exported": true,
+      "protected_components_roundtrip": true,
+      "expected_mesh_count": true,
+      "hinge_pivot_roundtrip": true,
+      "open_and_close_animations_roundtrip": true
+    },
+    "mesh_count": 62,
+    "actions": [
+      "SM_EscapeHatch_Lid|SM_EscapeHatch_Lid|EscapeHatch_Close",
+      "SM_EscapeHatch_Lid|SM_EscapeHatch_Lid|EscapeHatch_Open"
+    ],
+    "lid_pivot": [
+      0.73,
+      -1.65,
+      1.31
+    ]
+  },
+  "screenshots": {
+    "Submarine_NoRailing_ThreeQuarter.png": true,
+    "EscapeHatch_NoRailing_Open.png": true,
+    "EscapeHatch_NoRailing_Closed.png": true
+  },
+  "all_checks_passed": true
+}
